@@ -144,7 +144,7 @@ The photo gap is a compliance failure, not a harm to people pictured. Six of the
 
 **Security, privacy and ethics.** The data are aggregated counts with no individual records, and every published figure is a sum of cells in BITRE's own release. The website is static, collects no personal data and sets no cookies; the only stored value is the reader's theme choice, and the one third-party request is for Google Fonts. Section 2.4 sets out the privacy, First Nations, language, graphical-integrity, accessibility, participant and licence checks, and lists the risks that remain. The BITRE workbooks' licence could not be confirmed, so we cite BITRE and do not redistribute the workbooks [[TEAM: confirm BITRE licence on bitre.gov.au/about/copyright in a browser]].
 
-Note for the orchestrator: the old paragraph said "BITRE's suppression protects small groups". The audit found the national file has no suppression (60,390 cells of 1–4); only the state and First Nations files suppress below 5. The replacement drops that claim. The old paragraph's "Photographs ... listed in CREDITS.md" is also left out, because the credits are not on the site.
+Editing note: the old paragraph said "BITRE's suppression protects small groups". The audit found the national file has no suppression (60,390 cells of 1–4); only the state and First Nations files suppress below 5. The replacement drops that claim. The old paragraph's "Photographs ... listed in CREDITS.md" is also left out, because the credits are not on the site.
 
 ---
 

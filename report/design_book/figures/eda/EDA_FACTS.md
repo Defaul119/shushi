@@ -18,13 +18,13 @@ Proof: counted `NativeNode`/`MetaNode` entries in each `workflow.knime` under `k
 - Top level: 5 native (Excel Reader, Row Filter, Missing Value, Column Renamer, Math Formula) + 6 metanodes.
 - Metanodes: Population and road deaths 10, Ch1 9, Ch2 14, Ch3 26, Ch4 20, Ch5 28 (no nested metanodes).
 - **Total 112 native nodes + 6 metanodes** (5+10+9+14+26+20+28 = 112). The draft is correct.
-- Inconsistent mentions (grep over report/, website/, processing/, CLAUDE_CONTEXT/):
+- Inconsistent mentions (grep over report/, website/, processing/ and the team notes):
   - `report/STORYBOARD.md:260` "102 nodes in 6 sections" (wrong; should be 112 native nodes, 5 + 6 metanodes).
-  - `CLAUDE_CONTEXT/HANDOFF.md:175` "102 nodes in 6 metanodes" (dated 2026-11-27 log entry, superseded; Ch5 was 15 then, 28 now).
-  - `CLAUDE_CONTEXT/HANDOFF.md:174` "Ch5 15" (historic log; superseded by 28).
+  - Team handoff notes: "102 nodes in 6 metanodes" (dated 2026-11-27 log entry, superseded; Ch5 was 15 then, 28 now).
+  - Team handoff notes: "Ch5 15" (historic log; superseded by 28).
   - `report/design_book/GAPS.md:28` mentions the inconsistency (item 13), not an error itself; can be closed once STORYBOARD is fixed.
-  - `CLAUDE_CONTEXT/REBUILD_PLAN.md:94-176` use planning estimates ("about 13 / 19 / 16 nodes"); line 197 gives the correct actual 112. Fine, but they are plans, not claims.
-  - Consistent (112): `processing/VALIDATION.md:32`, `report/research/REPORT.md:84`, `HANDOFF.md:52`, `DESIGN_BOOK_DRAFT.md:143,208`.
+  - The team rebuild plan uses planning estimates ("about 13 / 19 / 16 nodes"); its final count gives the correct actual 112. Fine, but they are plans, not claims.
+  - Consistent (112): `processing/VALIDATION.md:32`, `report/research/REPORT.md:84`, the team handoff notes, `DESIGN_BOOK_DRAFT.md:143,208`.
   - `DESIGN_BOOK_DRAFT.md:208` "463 nodes and 16 output files" is the old build (historical claim; not re-verifiable now).
 
 ### A3. Section 2.2 / 2.3 recheck

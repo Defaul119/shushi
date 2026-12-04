@@ -1,5 +1,4 @@
 /* ch1.js: Chapter 1 figures (fig-1b lede unit chart, fig-1a indexed lines).
-   OWNED BY THE CHAPTER 1 AGENT.
    Interface: window.Charts[id] = { init(el, data), update(state) }
    Data: ch1_trend (year, hosp, road_deaths, population, hosp_per_100k, deaths_per_100k,
          hosp_per_death, series_note). Indexes (2011 = 100) are computed here, for presentation only. */

@@ -1,4 +1,4 @@
-/* ch2.css: owned by the Chapter 2 agent. Every rule scoped under #ch2 (#fig-2a / #fig-2b). */
+/* ch2.css: Chapter 2 styles. Every rule scoped under #ch2 (#fig-2a / #fig-2b). */
 
 /* "Show" label sits with the Counts / Per person toggle */
 #fig-2a .c2-show { display: inline-flex; align-items: center; gap: 8px; }

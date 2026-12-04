@@ -1,4 +1,4 @@
-/* ch4.js: Chapter 4 figures (fig-4a, fig-4b, fig-4c, fig-4d). OWNED BY THE CHAPTER 4 AGENT.
+/* ch4.js: Chapter 4 figures (fig-4a, fig-4b, fig-4c, fig-4d).
    fig-4a  monthly line, 2020 vs 2019 vs 2015-19 band; All road users <-> Cyclists; month read-out
    fig-4b  diverging bars, April 2020 vs April 2019 by road user
    fig-4c  annual cyclist admissions with the 2011-19 compound-growth trend carried to 2020

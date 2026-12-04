@@ -1,5 +1,5 @@
 /* ch2.js: Chapter 2 figures (fig-2a heatmap + 2011-21 line, fig-2b three aligned panels).
-   OWNED BY THE CHAPTER 2 AGENT. Interface: Charts['fig-x'] = { init(el, data), update(state) }.
+   Interface: Charts['fig-x'] = { init(el, data), update(state) }.
    Also registers this chapter's data-fill keys (c2_*) on window.Facts at script load. */
 (function () {
   'use strict';

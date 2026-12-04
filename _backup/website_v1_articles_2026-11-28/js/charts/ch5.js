@@ -1,5 +1,4 @@
 /* ch5.js: Chapter 5 figures (fig-5a trend lines, fig-5b paired road-user bars, fig-5c area share / average stay).
-   OWNED BY THE CHAPTER 5 AGENT.
    Interface: window.Charts[id] = { init(el, data), update(state) }  (see ch1.js).
    Data: ch5_first_nations_trend (year, status, hosp, bed_days, population, hosp_per_100k; population and rate
          only for 2011, 2016, 2021) and ch5_first_nations_profile (view = road_user | remoteness).

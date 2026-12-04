@@ -1,6 +1,6 @@
 # T8 References: final APA 7 reference list for the Design Book
 
-Prepared 4 December 2026. Contents: (A) final reference list, (B) in-text edits, (C) citation inventory, (D) unverified items and notes. Usability section: `4_2_usability.md` appeared in the scratchpad while this was being finished and its REFERENCES CITED list has been merged (Bangor et al. 2009, Brooke 1996, Nielsen 1993, Nielsen 1994, Nielsen & Landauer 1993, Sauro 2011, plus the Curtin, MinterEllison and Swinburne entries already present). Its in-text forms are already APA, so no 4.2 edits are listed.
+Prepared 4 December 2026. Contents: (A) final reference list, (B) in-text edits, (C) citation inventory, (D) unverified items and notes. Usability section: `4_2_usability.md` was finished at the same time and its REFERENCES CITED list has been merged (Bangor et al. 2009, Brooke 1996, Nielsen 1993, Nielsen 1994, Nielsen & Landauer 1993, Sauro 2011, plus the Curtin, MinterEllison and Swinburne entries already present). Its in-text forms are already APA, so no 4.2 edits are listed.
 
 ## (A) FINAL REFERENCE LIST (APA 7)
 

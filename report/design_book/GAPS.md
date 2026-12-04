@@ -1,4 +1,4 @@
-> **Status 2026-12-04:** superseded by `DESIGN_BOOK.md` (final draft; plan + log in `FINISH_PLAN.md`). Book-side items DONE: 3 (v3 a11y audit, `audit/A11Y_AUDIT_V3.md`), 6 (new EDA figures from final data), 7 (v3 wireframes + storyboard), 9 (licences researched; BITRE still unconfirmed → TEAM tag), 12 (references), 13–14 (112 nodes; 117,919 rows), 17, 18 (noted). Ethics section 2.4 added. Still open, as placeholders: 1 usability sessions, 4 title-page details, 5 screenshots, 10 Mercury URL, 11 tutor feedback. Website-side items (2 tables, 8 copy, photo credits, fonts…) are listed in the book's **Appendix G** and were not changed (user decision).
+> **Status 2026-12-04:** superseded by `DESIGN_BOOK.md` (final draft; plan + log in `FINISH_PLAN.md`). Book-side items DONE: 3 (v3 a11y audit, `audit/A11Y_AUDIT_V3.md`), 6 (new EDA figures from final data), 7 (v3 wireframes + storyboard), 9 (licences researched; BITRE still unconfirmed → TEAM tag), 12 (references), 13–14 (112 nodes; 117,919 rows), 17, 18 (noted). Ethics section 2.4 added. Still open, as placeholders: 1 usability sessions, 4 title-page details, 5 screenshots, 10 Mercury URL, 11 tutor feedback. Website-side items (2 tables, 8 copy, photo credits, fonts…) are listed in the book's **Appendix G** and were not changed (team decision).
 
 # Design Book: gaps the team must close
 
@@ -19,16 +19,16 @@ Ordered by priority. Placeholders in `DESIGN_BOOK_DRAFT.md` are marked `[[TODO: 
    - Ch5 "57–76% of the decade's count rise remains real". `DATA_CHECKS.md` gives 76% after population growth only, 57% after the identification correction, and 25% under the most generous stacking. The site omits the 25% floor.
    - Ch3 impact-speed figures (Hussain et al. 2019) are literature and need a visible citation.
 
-   HANDOFF.md also lists the Ch5 headline as differing from the approved one.
+   The team notes also list the Ch5 headline as differing from the approved one.
 9. **Licences.** The BITRE hospitalised-injury licence and the ARDD licence (recorded as CC BY 3.0 AU) are unverified (`data/supplementary/SOURCES.md`). The photos are CC BY / CC BY-SA, so check that attribution is visible on the site, not only in `img/photos/CREDITS.md`.
 10. **Deploy to Mercury and commit.** Usability sessions should run on the deployed URL (add it to the title page). The v3 site, `knime/` (including `BeyondTheRoadToll.knwf`), `processing/knime/` and `report/LAYOUT_SPEC.md` are untracked or uncommitted on branch `3-clean-validate-data`.
 
 ## Should do
 
-11. **Tutor and peer feedback.** None is recorded in the repository. If feedback was given at Stand Up 1 or 2 (or in tutorials), add it to Section 4.1 with what changed. Section 4.1 currently uses only internal team feedback quoted from `CLAUDE_CONTEXT/DASHBOARD_PLAN.md` and HANDOFF.md (30 Nov).
+11. **Tutor and peer feedback.** None is recorded in the repository. If feedback was given at Stand Up 1 or 2 (or in tutorials), add it to Section 4.1 with what changed. Section 4.1 currently uses only internal team feedback quoted from the team's planning notes (30 Nov).
 12. **References.** The design and evaluation works listed (Munzner, Tufte, Segel & Heer, Bostock et al., Brooke, Bangor et al., Nielsen & Landauer, Wilson, WCAG 2.2) are real, but none is cited anywhere in the repository. Keep only those the team actually consulted, and add access dates. Copy into the References the outside sources the website quotes; the full lists are in `report/research/SYNTHESIS.md` §7 and `SOLUTIONS.md`.
-13. **Node-count inconsistency.** `report/STORYBOARD.md` (Methods box) says "102 nodes in 6 sections", but `processing/VALIDATION.md` and HANDOFF say 112 native nodes plus 6 metanodes. The book uses 112. Fix STORYBOARD and any on-site methods text.
-14. **Raw row count.** The book gives the national `raw` sheet as range A1:M118048 (about 118,000 rows, 13 columns), read from the xlsx dimension tag. HANDOFF §4 says 117,919 rows. Confirm the exact count in KNIME (Excel Reader output) and use one number.
+13. **Node-count inconsistency.** `report/STORYBOARD.md` (Methods box) says "102 nodes in 6 sections", but `processing/VALIDATION.md` and the team notes say 112 native nodes plus 6 metanodes. The book uses 112. Fix STORYBOARD and any on-site methods text.
+14. **Raw row count.** The book gives the national `raw` sheet as range A1:M118048 (about 118,000 rows, 13 columns), read from the xlsx dimension tag. The team notes say 117,919 rows. Confirm the exact count in KNIME (Excel Reader output) and use one number.
 15. **Decide the role of the Solutions and Behind the Data pages.** The brief says supplementary literature and data are only for context. Consider stating this on those pages, and keep them out of the main assessment narrative unless they are needed.
 16. **External font request.** `index.html` loads Newsreader and Public Sans from Google Fonts, which contradicts the earlier "no CDN at runtime" rule in `website/README.md`. Self-host the fonts, or accept the request and update the README.
 17. **Smaller differences between sources, all resolved in favour of `DATA_CHECKS.md` / `KEY_NUMBERS.md`:**

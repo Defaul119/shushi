@@ -57,7 +57,7 @@ async function open(w,th,h=900){const pg=await b.newPage();await pg.setViewport(
   if(r){R['svgSeq_'+r.cls.split(' ')[0]]=r}}
  await pg.close()}
 // screenshots
-{const pg=await open(1280,'light',900);await pg.screenshot({path:'/private/tmp/claude-501/s/175472180493/scratchpad/audit/shots/index_1280_light_full.png',fullPage:true});await pg.close()}
-{const pg=await open(375,'dark',812);const A2='/private/tmp/claude-501/s/175472180493/scratchpad/audit/shots/';
+{const pg=await open(1280,'light',900);await pg.screenshot({path:'shots/index_1280_light_full.png',fullPage:true});await pg.close()}
+{const pg=await open(375,'dark',812);const A2='shots/';
  for(let i=0;i<3;i++){await pg.evaluate(i=>window.scrollTo(0,i*812),i);await sleep(500);await pg.screenshot({path:A2+`index_375_dark_screen${i+1}.png`})}await pg.close()}
 fs.writeFileSync(__dirname+'/audit3.json',JSON.stringify(R,null,1));await b.close()})();

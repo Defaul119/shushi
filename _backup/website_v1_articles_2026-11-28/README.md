@@ -5,16 +5,16 @@ A static, single-page D3 v7 data story (COS30045). Plain HTML, CSS and JS: no bu
 ## Structure
 ```
 index.html            every block in LAYOUT_SPEC order; every figure is the figure-block component
-css/tokens.css        :root tokens, light + dark (orchestrator)
-css/base.css          reset, typography, focus rings, reduced motion (orchestrator)
-css/layout.css        text column 680px, figure breakout 1040px at >= 960px, nav, hero, panels (orchestrator)
-css/components.css    figure block, controls (>= 44px), tooltip, details/table (orchestrator)
-css/ch1.css..ch5.css  one per chapter (chapter agents)
+css/tokens.css        :root tokens, light + dark (shared)
+css/base.css          reset, typography, focus rings, reduced motion (shared)
+css/layout.css        text column 680px, figure breakout 1040px at >= 960px, nav, hero, panels (shared)
+css/components.css    figure block, controls (>= 44px), tooltip, details/table (shared)
+css/ch1.css..ch5.css  one per chapter (per chapter)
 js/vendor/d3.min.js   D3 7.9.0 (local copy)
-js/common.js          window.Viz: loader, formatters, tooltip, responsive, segmented, fillTable, tokens (orchestrator)
-js/facts.js           window.Facts: data-fill registry + fillProse() (orchestrator)
-js/main.js            boot: load data -> fillProse -> init figures -> scroll-spy (orchestrator)
-js/charts/ch1..ch5.js one module per chapter registering window.Charts['fig-..'] (chapter agents)
+js/common.js          window.Viz: loader, formatters, tooltip, responsive, segmented, fillTable, tokens (shared)
+js/facts.js           window.Facts: data-fill registry + fillProse() (shared)
+js/main.js            boot: load data -> fillProse -> init figures -> scroll-spy (shared)
+js/charts/ch1..ch5.js one module per chapter registering window.Charts['fig-..'] (per chapter)
 data/*.csv            the 7 contract CSVs (copied by sync_data.sh)
 sync_data.sh          copies data/processed/*.csv (7 contract files only) into data/
 ```
@@ -34,7 +34,7 @@ Chapter N (1 to 5) may edit **only**:
 - the inside of `<section id="chN">` in `index.html` (body copy, figure blocks, controls markup, notes, titles, `data-fill` spans)
 - Chapter 1 also owns the inside of `<figure id="fig-1b">` in the hero.
 
-**Not editable by chapter agents (orchestrator-owned):** `js/common.js`, `js/facts.js`, `js/main.js`, `css/tokens.css`, `css/base.css`, `css/layout.css`, `css/components.css`, the head/masthead/nav/closing/methods/downloads/footer parts of `index.html`, `sync_data.sh`, `data/`. Need a helper, a formatter, a token, or a new `data-fill` key? Send the orchestrator a change request (what and why, with the exact code for facts.js if it is a number). Do not fork a shared helper into your chapter file. Never add external requests, frameworks or new vendor files.
+**Not editable from chapter files (shared):** `js/common.js`, `js/facts.js`, `js/main.js`, `css/tokens.css`, `css/base.css`, `css/layout.css`, `css/components.css`, the head/masthead/nav/closing/methods/downloads/footer parts of `index.html`, `sync_data.sh`, `data/`. Need a helper, a formatter, a token, or a new `data-fill` key? Send the shared-file owner a change request (what and why, with the exact code for facts.js if it is a number). Do not fork a shared helper into your chapter file. Never add external requests, frameworks or new vendor files.
 
 ## Figure module interface
 ```js

@@ -4,12 +4,12 @@ Project: "Beyond the Road Toll" (COS30045 A3). Access date for every entry: **20
 
 ## How to read this file
 
-- **Method.** Pages were opened with the WebFetch tool; web searches only located URLs. WebFetch returns an extraction by a small model and clips quotes to about 125 characters, so every quote below is a short verbatim fragment as returned. Spot-check the 2-3 quotes you actually use by opening the page in a browser before they go into the report.
+- **Method.** Pages were opened with an automated page-fetch tool; web searches only located URLs. The tool returns an extract and clips quotes to about 125 characters, so every quote below is a short verbatim fragment as returned. Spot-check the 2-3 quotes you actually use by opening the page in a browser before they go into the report.
 - **Status key.**
   - VERIFIED = page opened, quotes taken from it.
   - VERIFIED-2 = opened, but only a secondary or partial source (primary page blocked, or only part of the page was readable). The caveat is stated in the entry.
   - UNVERIFIED = could not be opened (timeout, HTTP 403/404). Anything we know about it came from a web-search excerpt only. Do not cite those from this file; open them by hand first.
-- Network note: bitre.gov.au, infrastructure.gov.au, roadsafety.gov.au, nhmrc.gov.au and stylemanual.gov.au timed out on every attempt (WebFetch "no data for 30s", and plain `curl` could not connect). data.gov.au, researchdata.edu.au, aiatsis.gov.au, oaic.gov.au, humanrights.gov.au, www.aihw.gov.au and dl.acm.org returned HTTP 403. web.archive.org is blocked by the tool. Retried several times, including after a delay.
+- Network note: bitre.gov.au, infrastructure.gov.au, roadsafety.gov.au, nhmrc.gov.au and stylemanual.gov.au timed out on every attempt (the fetch tool gave "no data for 30s", and plain `curl` could not connect). data.gov.au, researchdata.edu.au, aiatsis.gov.au, oaic.gov.au, humanrights.gov.au, www.aihw.gov.au and dl.acm.org returned HTTP 403. web.archive.org is blocked by the tool. Retried several times, including after a delay.
 
 ## Summary table
 

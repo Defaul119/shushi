@@ -2,8 +2,10 @@ import pandas as pd, numpy as np, matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
-R="/Users/tritran2411/Desktop/COS30045A3-Shu-Group/data/processed/"
-O="/private/tmp/claude-501/s/175472180493/scratchpad/eda/"
+import os
+_ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),"..",".."))
+R=os.path.join(_ROOT,"data","processed")+os.sep
+O=os.path.join(_ROOT,"report","design_book","figures","eda")+os.sep
 SRC="Source: BITRE hospitalised injury data, Sep 2023 release; own analysis"
 OI=dict(blue="#0072B2",orange="#E69F00",green="#009E73",verm="#D55E00",sky="#56B4E9",pink="#CC79A7",yellow="#F0E442",grey="#666666")
 plt.rcParams.update({"font.size":13,"axes.titlesize":15,"axes.labelsize":13,"axes.spines.top":False,"axes.spines.right":False,"font.family":"DejaVu Sans"})

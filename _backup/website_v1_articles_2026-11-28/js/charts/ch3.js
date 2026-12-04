@@ -1,5 +1,5 @@
 /* ch3.js: Chapter 3 figures (fig-3a paired bars, fig-3b age dot plot, fig-3c counterparty dot list).
-   OWNED BY THE CHAPTER 3 AGENT. Interface: Charts['fig-x'] = { init(el, data), update(state) }.
+   Interface: Charts['fig-x'] = { init(el, data), update(state) }.
    Every number is computed from severity.csv. Shares = road-user row / "All road users" row,
    same view and category (All ages). No new data-fill keys: the prose uses the existing registry. */
 (function () {

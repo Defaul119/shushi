@@ -1,8 +1,8 @@
 # QA_STRUCTURE.md: independent QA of DESIGN_BOOK.md (citations, template coverage, placeholders, consistency, length)
 
-Book checked: `report/design_book/DESIGN_BOOK.md` (1,320 lines). Read-only; nothing in the repo was edited. Line numbers are lines of that file. Numbers were not re-verified (another agent does that), except where two sections disagree with each other.
+Book checked: `report/design_book/DESIGN_BOOK.md` (1,320 lines). Read-only; nothing in the repo was edited. Line numbers are lines of that file. Numbers were not re-verified (a separate check does that), except where two sections disagree with each other.
 
-Helper scripts used (scratchpad only): `/private/tmp/claude-501/s/175472180493/scratchpad/qa/tools/` (`ph.py` placeholders, `refs.py`/`cit.py` citations, `misc.py` figures and cross-references, `wc.py` word counts).
+Helper scripts used (not kept in the repo): (`ph.py` placeholders, `refs.py`/`cit.py` citations, `misc.py` figures and cross-references, `wc.py` word counts).
 
 ## Summary
 
@@ -64,7 +64,7 @@ Helper scripts used (scratchpad only): `/private/tmp/claude-501/s/175472180493/s
 | 3.3 Interactive features and role | Lines 477-489 | Met |
 | 3.3 Table of interactions (method, behaviour, response) | Lines 491-525 (same three column headings as the template) | Met |
 | 4.1 Iterative process | Lines 530-552 | Met |
-| 4.1 Feedback (peers, users, instructors) and changes | Lines 539-544; tutor/peer feedback `[[TEAM]]` at 544 | Partly pending. Only internal feedback is recorded. `CLAUDE_CONTEXT/LATER_PHASES_PLAN.md:82` says the user remembers Stand Up/tutor comments, so this cannot be filled from the repo. |
+| 4.1 Feedback (peers, users, instructors) and changes | Lines 539-544; tutor/peer feedback `[[TEAM]]` at 544 | Partly pending. Only internal feedback is recorded. The team planning notes say a team member remembers Stand Up/tutor comments, so this cannot be filled from the repo. |
 | 4.1 Before-and-after comparisons | Figures 22-24 and sketch table (lines 546-566) | Met; Figure 24 pending. Figure 22 shows the bed-days step but Figure 23 shows the deaths-in-hospital step, so the "before" and "after" are not in the same state (see Check 4). |
 | 4.1 Adjustments due to programming issues | Lines 568-575 | Met |
 | 4.1 Accessibility features | Lines 577-606 (as built plus two audits) | Met |
@@ -315,7 +315,7 @@ Terminology checks that passed: "Cyclist" (labels) against "cyclists" (prose) is
 | X7 | 275-282 vs 417 vs 609 | None found: §3.1 and §5 consistently say the causal lines are listed in §2.4.3, which agrees with it. §5 verdict agrees with §2.4 conclusion ("acceptable for classroom assessment ... not yet ready for wider public release"). | n/a | No action. |
 | X8 | claims of "fixed" for SITE FIX items | None found. Every statement about the site (lines 429, 440, 499, 604-606) describes the current state and the book says at lines 231 and 1270 that nothing was changed. | n/a | No action. |
 | X9 | 1263 vs 819 etc. | Meta-text addressed to the assembler or team remains | `APA 7th edition; alphabetical within each group. In the Word version, apply a 1.27 cm hanging indent to every entry.` (line 819); `(Add rows as needed, ordered by priority score.)` (line 768); `print Appendices A, B, C (task cards), E and F for each session; Appendix D is filled in by the note-taker. Fill the bracketed fields before printing (...)` (line 1055) | Line 819: `APA 7th edition.` (hanging indent belongs in the exporter). Line 768: delete the line. Line 1055: keep the first sentence (it describes the appendices) and delete `print Appendices A, B, C (task cards), E and F for each session; Appendix D is filled in by the note-taker. Fill the bracketed fields before printing (` ... `).` or move it to Appendix C's materials line. |
-| X10 | 231, 262-304 | References to internal planning files in a university document | `(E4; `GAPS.md` item 8)` (line 276); `(E4)`, `(E5)`, `(E3)`, `(E6)` | Line 276: `(ethics check E4)`. The codes E1-E6 are defined at line 231; add `, listed in `report/design_book/ethics/ETHICS_EVIDENCE.md` and Appendix H` there. Also line 538 `recorded in `CLAUDE_CONTEXT/DASHBOARD_PLAN.md`` is acceptable as an evidence pointer; consider `recorded in the project log (`CLAUDE_CONTEXT/DASHBOARD_PLAN.md`)`. |
+| X10 | 231, 262-304 | References to internal planning files in a university document | `(E4; `GAPS.md` item 8)` (line 276); `(E4)`, `(E5)`, `(E3)`, `(E6)` | Line 276: `(ethics check E4)`. The codes E1-E6 are defined at line 231; add `, listed in `report/design_book/ethics/ETHICS_EVIDENCE.md` and Appendix H` there. Also line 538 `recorded in the team's planning notes` is acceptable as an evidence pointer; consider `recorded in the project log`. |
 
 ---
 
