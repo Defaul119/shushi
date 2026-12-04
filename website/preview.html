@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Road Toll — Chapter 1 style preview</title>
+<meta name="description" content="A style preview of chapter 1 of Beyond the Road Toll: what happened to hospitalised road injuries in Australia, 2011 to 2021.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23F1532B'/%3E%3Cpath d='M4 12c0-4 4-4 5-7s0-4 3-4' fill='none' stroke='%23FFF7EC' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/ch1.css">
+<link rel="stylesheet" href="css/redo.css">
+</head>
+<body class="preview">
+<a class="skip-link" href="#main">Skip to the story</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="site-name" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 20c0-5.5 5.5-5.5 6.5-9.5S10.5 5.5 14 4" opacity=".95"/>
+          <path d="M14.5 20c0-4 3-4.5 4.5-7.5" opacity=".55"/>
+        </svg>
+      </span>
+      <span>Beyond the Road Toll</span>
+    </a>
+    <div class="topbar-actions">
+      <p class="chapter-pill">Chapter 1 of 5</p>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11Z"/>
+        </svg>
+        <span class="theme-toggle-label">Dark</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="load-error" class="load-error" role="alert" hidden></div>
+
+<main id="main">
+  <div class="shell">
+
+    <header class="hero" id="top">
+      <div class="hero-copy">
+        <p class="hero-kicker"><span class="kicker-pill"><span class="kicker-dot" aria-hidden="true"></span>Road safety &middot; Data investigation</span></p>
+        <h1>Beyond the <span class="squiggle">road toll<svg class="squiggle-svg" viewBox="0 0 220 18" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M3 13C38 5 74 4 110 9s72 7 107-4" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></span></h1>
+        <p class="standfirst">Fewer Australians are dying on the roads. The number being seriously hurt hasn&rsquo;t fallen. Here&rsquo;s who is being hurt, and how badly.</p>
+        <p class="byline"><span class="byline-chip">By Shu &middot; 2026</span></p>
+      </div>
+      <figure class="hero-art illus-frame">
+        <img src="img/illustrations/hero-commute-warm.svg" alt="An illustrated street: people wait at a tram shelter with a dog while a delivery rider passes on a scooter." width="894" height="426">
+      </figure>
+    </header>
+
+    <section class="board" id="ch1" aria-labelledby="ch1-h">
+      <div class="board-inner">
+        <header class="board-head">
+          <span class="board-num" aria-hidden="true">01</span>
+          <div class="board-head-copy">
+            <p class="board-kicker">Sam asks: is the road getting safer?</p>
+            <h2 id="ch1-h">The road toll is falling. The injury toll isn&rsquo;t.</h2>
+            <p class="board-topic">Road deaths fell <span data-fill="deaths_chg">11.5%</span> between 2011 and 2021. Hospital admissions rose <span data-fill="hosp_chg">16%</span>, to <span data-fill="hosp_2021">39,505</span>. Per person, the rate barely moved: <span data-fill="rate_2011">152.3</span> to <span data-fill="rate_2021">153.8</span> admissions per 100,000 people. That is now <span data-fill="per_death_2021">35</span> admissions for every road death, up from <span data-fill="c1_per_death_2011">27</span>.</p>
+          </div>
+          <figure class="board-art illus-frame">
+            <img src="img/illustrations/injured-warm.svg" alt="An illustration of a person standing on crutches with a cast on one leg." width="509" height="508">
+          </figure>
+        </header>
+
+        <div class="board-explore" role="group" aria-label="Explore chapter 1">
+          <span class="explore-label">Explore</span>
+          <div class="explore-controls"></div>
+          <output class="board-chip" aria-live="off"></output>
+        </div>
+
+        <div class="board-grid">
+          <figure class="panel" id="ch1-a">
+            <span class="panel-tag" aria-hidden="true">A</span>
+            <h3 class="panel-title">Deaths down <span data-fill="deaths_chg">11.5%</span>, admissions up <span data-fill="hosp_chg">16%</span> since 2011</h3>
+            <p class="panel-sub">Indexed lines, 2011 = 100 &middot; hospitalisations, road deaths and population &middot; 2011&ndash;2021</p>
+            <div class="panel-chart" role="img" aria-label="Line chart, indexed to 2011 = 100: road deaths fall while hospital admissions rise, 2011 to 2021."></div>
+          </figure>
+          <figure class="panel" id="ch1-b">
+            <span class="panel-tag" aria-hidden="true">B</span>
+            <h3 class="panel-title">For every road death in 2021, <span data-fill="per_death_2021">35</span> people were admitted to hospital</h3>
+            <p class="panel-sub">One square is one person &middot; the selected year, 2021 first &middot; 2011&ndash;2021</p>
+            <div class="panel-chart" role="img" aria-label="Unit chart for 2021: one road death and the people admitted to hospital for each death."></div>
+          </figure>
+        </div>
+
+        <footer class="board-foot">
+          <details class="board-data"><summary>Show the numbers</summary><div class="board-tables"></div><div class="notes-inline"><h3>Notes and sources</h3><p><strong>Read with care.</strong> Hospitalisations are people discharged alive (BITRE Table 1). Road deaths come from the Australian Road Deaths Database. Victoria (2012) and NSW (2017) stopped counting emergency-only cases, which lowers later counts. Per-person rates use ABS population at 30 June. Source: BITRE hospitalised injury data and ARDD; ABS.</p></div></details>
+        </footer>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-credit">
+      <p>Team Shu &middot; COS30045 Data Visualisation &middot; Swinburne University of Technology &middot; 2026</p>
+      <p>Data: BITRE hospitalised injury data and Australian Road Deaths Database (ARDD); ABS population estimates.</p>
+    </div>
+    <p class="preview-note">Style preview &mdash; chapter 1 of 5</p>
+  </div>
+</footer>
+
+<script src="js/vendor/d3.min.js"></script>
+<script src="js/common.js"></script>
+<script src="js/facts.js"></script>
+<script src="js/charts/ch1.js"></script>
+<script src="js/main.js"></script>
+<script>
+(function () {
+  var KEY = 'btrt-theme';
+  var root = document.documentElement;
+  var btn = document.getElementById('theme-toggle');
+  var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  if (!btn) return;
+
+  function stored() {
+    try {
+      var v = localStorage.getItem(KEY);
+      return v === 'light' || v === 'dark' ? v : null;
+    } catch (e) { return null; }
+  }
+  function effective() {
+    var s = stored();
+    return s || (media && media.matches ? 'dark' : 'light');
+  }
+  function sync() {
+    btn.setAttribute('aria-pressed', effective() === 'dark' ? 'true' : 'false');
+  }
+
+  var pref = stored();
+  if (pref) root.setAttribute('data-theme', pref);
+  sync();
+
+  btn.addEventListener('click', function () {
+    var next = effective() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    sync();
+  });
+
+  /* With no stored choice, keep following the system theme live. */
+  function onSystemChange() {
+    if (!stored()) {
+      root.removeAttribute('data-theme');
+      sync();
+    }
+  }
+  if (media) {
+    if (media.addEventListener) media.addEventListener('change', onSystemChange);
+    else if (media.addListener) media.addListener(onSystemChange);
+  }
+})();
+</script>
+</body>
+</html>

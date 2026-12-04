@@ -1,0 +1,518 @@
+{
+ "skip": {
+  "a": {
+   "cls": "skip-link",
+   "top": 8,
+   "vis": true
+  },
+  "c": {
+   "hash": "#main",
+   "active": "BODY",
+   "tab": null,
+   "mainTop": 98,
+   "scrollY": 0
+  },
+  "d": {
+   "next": "01The ParadoxAre our roads really gettin",
+   "inMain": true
+  }
+ },
+ "toggles": [
+  {
+   "i": 0,
+   "key": "Enter",
+   "txt": "",
+   "changed": true,
+   "b": "|false||nav-sub-toggle",
+   "a": "|true||nav-sub-toggle"
+  },
+  {
+   "i": 0,
+   "key": "Space",
+   "txt": "",
+   "changed": true,
+   "b": "|true||nav-sub-toggle",
+   "a": "|false||nav-sub-toggle"
+  },
+  {
+   "i": 1,
+   "key": "Enter",
+   "txt": "",
+   "changed": true,
+   "b": "|false||nav-sub-toggle",
+   "a": "|true||nav-sub-toggle"
+  },
+  {
+   "i": 1,
+   "key": "Space",
+   "txt": "",
+   "changed": true,
+   "b": "|true||nav-sub-toggle",
+   "a": "|false||nav-sub-toggle"
+  },
+  {
+   "i": 2,
+   "key": "Enter",
+   "txt": "",
+   "changed": true,
+   "b": "|false||nav-sub-toggle",
+   "a": "|true||nav-sub-toggle"
+  },
+  {
+   "i": 2,
+   "key": "Space",
+   "txt": "",
+   "changed": true,
+   "b": "|true||nav-sub-toggle",
+   "a": "|false||nav-sub-toggle"
+  },
+  {
+   "i": 3,
+   "key": "Enter",
+   "txt": "Dark theme",
+   "changed": true,
+   "b": "|||theme-switch",
+   "a": "|||theme-switch"
+  },
+  {
+   "i": 3,
+   "key": "Space",
+   "txt": "Dark theme",
+   "changed": true,
+   "b": "|||theme-switch",
+   "a": "|||theme-switch"
+  },
+  {
+   "i": 4,
+   "key": "Enter",
+   "txt": "Counts",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 4,
+   "key": "Space",
+   "txt": "Counts",
+   "changed": false,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 5,
+   "key": "Enter",
+   "txt": "Per 100,000",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 5,
+   "key": "Space",
+   "txt": "Per 100,000",
+   "changed": false,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 6,
+   "key": "Enter",
+   "txt": "‹",
+   "changed": true,
+   "b": "|||ch1-step",
+   "a": "|||ch1-step"
+  },
+  {
+   "i": 6,
+   "key": "Space",
+   "txt": "‹",
+   "changed": true,
+   "b": "|||ch1-step",
+   "a": "|||ch1-step"
+  },
+  {
+   "i": 7,
+   "key": "Enter",
+   "txt": "›",
+   "changed": true,
+   "b": "|||ch1-step",
+   "a": "|||ch1-step"
+  },
+  {
+   "i": 7,
+   "key": "Space",
+   "txt": "›",
+   "changed": true,
+   "b": "|||ch1-step",
+   "a": "|||ch1-step"
+  },
+  {
+   "i": 8,
+   "key": "Enter",
+   "txt": "Counts",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 8,
+   "key": "Space",
+   "txt": "Counts",
+   "changed": false,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 9,
+   "key": "Enter",
+   "txt": "Per person",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 9,
+   "key": "Space",
+   "txt": "Per person",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 10,
+   "key": "Enter",
+   "txt": "Deaths in hospital",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 10,
+   "key": "Space",
+   "txt": "Deaths in hospital",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 11,
+   "key": "Enter",
+   "txt": "Days in hospital",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 11,
+   "key": "Space",
+   "txt": "Days in hospital",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 12,
+   "key": "Enter",
+   "txt": "All road users",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 12,
+   "key": "Space",
+   "txt": "All road users",
+   "changed": false,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 13,
+   "key": "Enter",
+   "txt": "Car driver",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 13,
+   "key": "Space",
+   "txt": "Car driver",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 14,
+   "key": "Enter",
+   "txt": "Car passenger",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 14,
+   "key": "Space",
+   "txt": "Car passenger",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 15,
+   "key": "Enter",
+   "txt": "Motorcyclist",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 15,
+   "key": "Space",
+   "txt": "Motorcyclist",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 16,
+   "key": "Enter",
+   "txt": "Cyclist",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 16,
+   "key": "Space",
+   "txt": "Cyclist",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 17,
+   "key": "Enter",
+   "txt": "Pedestrian",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 17,
+   "key": "Space",
+   "txt": "Pedestrian",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 18,
+   "key": "Enter",
+   "txt": "Per 100,000",
+   "changed": false,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 18,
+   "key": "Space",
+   "txt": "Per 100,000",
+   "changed": false,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 19,
+   "key": "Enter",
+   "txt": "Index (2011 = 100)",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 19,
+   "key": "Space",
+   "txt": "Index (2011 = 100)",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 20,
+   "key": "Enter",
+   "txt": "By road user",
+   "changed": false,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 20,
+   "key": "Space",
+   "txt": "By road user",
+   "changed": false,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 21,
+   "key": "Enter",
+   "txt": "By where they live",
+   "changed": true,
+   "b": "false|||",
+   "a": "true|||"
+  },
+  {
+   "i": 21,
+   "key": "Space",
+   "txt": "By where they live",
+   "changed": true,
+   "b": "true|||",
+   "a": "true|||"
+  },
+  {
+   "i": 22,
+   "key": "Enter",
+   "txt": "First Nations",
+   "changed": true,
+   "b": "false|||ch5-hl-btn",
+   "a": "true|||ch5-hl-btn"
+  },
+  {
+   "i": 22,
+   "key": "Space",
+   "txt": "First Nations",
+   "changed": true,
+   "b": "true|||ch5-hl-btn",
+   "a": "false|||ch5-hl-btn"
+  },
+  {
+   "i": 23,
+   "key": "Enter",
+   "txt": "Non-Indigenous",
+   "changed": true,
+   "b": "false|||ch5-hl-btn",
+   "a": "true|||ch5-hl-btn"
+  },
+  {
+   "i": 23,
+   "key": "Space",
+   "txt": "Non-Indigenous",
+   "changed": true,
+   "b": "true|||ch5-hl-btn",
+   "a": "false|||ch5-hl-btn"
+  }
+ ],
+ "esc": {
+  "t1": {
+   "cls": "viz-tooltip is-open",
+   "disp": "block",
+   "op": "1",
+   "vis": "visible",
+   "txt": "Cyclists aged 65–742014: 389 admitted"
+  },
+  "t2": {
+   "disp": "block",
+   "op": "0",
+   "vis": "hidden"
+  }
+ },
+ "svgFocus": [
+  {
+   "s": "g.c2-cell",
+   "fv": true,
+   "outline": "none 3px",
+   "childStyleChanged": false
+  },
+  {
+   "s": "g.c3a-row",
+   "fv": true,
+   "outline": "none 3px",
+   "childStyleChanged": true
+  },
+  {
+   "s": "g.c3b-row",
+   "fv": true,
+   "outline": "none 3px",
+   "childStyleChanged": true
+  },
+  {
+   "s": "g.c4-refg",
+   "fv": true,
+   "outline": "none 3px",
+   "childStyleChanged": true
+  },
+  {
+   "s": "g.c4-row",
+   "fv": true,
+   "outline": "none 3px",
+   "childStyleChanged": true
+  },
+  {
+   "s": "g.ch5-row",
+   "fv": true,
+   "outline": "none 3px",
+   "childStyleChanged": true
+  },
+  {
+   "s": ".c2-hit",
+   "fv": true,
+   "outline": "solid 3px",
+   "childStyleChanged": false
+  },
+  {
+   "s": ".c4-hit",
+   "fv": true,
+   "outline": "solid 3px",
+   "childStyleChanged": false
+  },
+  {
+   "s": ".ch1-hit",
+   "fv": true,
+   "outline": "solid 3px",
+   "childStyleChanged": false
+  }
+ ],
+ "svgSeq_c2-cell": {
+  "cls": "c2-cell",
+  "fv": true,
+  "kids": []
+ },
+ "svgSeq_c3a-row": {
+  "cls": "c3a-row is-sel",
+  "fv": true,
+  "kids": [
+   "c3-hit:rgb(11, 79, 138)/3px/op1"
+  ]
+ },
+ "svgSeq_c3b-row": {
+  "cls": "c3b-row",
+  "fv": true,
+  "kids": [
+   "c3-hit:rgb(11, 79, 138)/3px/op1"
+  ]
+ },
+ "svgSeq_c4-refg": {
+  "cls": "c4-refg is-sel",
+  "fv": true,
+  "kids": [
+   "c4-refhit:none/1px/op0.7",
+   "c4-focus:rgb(11, 79, 138)/3px/op1"
+  ]
+ },
+ "svgSeq_c4-row": {
+  "cls": "c4-row",
+  "fv": true,
+  "kids": [
+   "c4-rowbg:none/1px/op0.4",
+   "c4-focus:rgb(11, 79, 138)/3px/op1"
+  ]
+ },
+ "svgSeq_ch5-row": {
+  "cls": "ch5-row",
+  "fv": true,
+  "kids": [
+   "ch5-rowhit:rgb(11, 79, 138)/3px/op1"
+  ]
+ }
+}

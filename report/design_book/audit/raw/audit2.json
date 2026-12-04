@@ -1,0 +1,3942 @@
+{
+ "overflow": [
+  {
+   "p": "index",
+   "lab": "375",
+   "sw": 375,
+   "cw": 375,
+   "bsw": 375,
+   "off": [],
+   "n": 0
+  },
+  {
+   "p": "index",
+   "lab": "1280",
+   "sw": 1280,
+   "cw": 1280,
+   "bsw": 1280,
+   "off": [],
+   "n": 0
+  },
+  {
+   "p": "index",
+   "lab": "1280@200%",
+   "sw": 640,
+   "cw": 640,
+   "bsw": 640,
+   "off": [],
+   "n": 0
+  },
+  {
+   "p": "causes",
+   "lab": "375",
+   "sw": 375,
+   "cw": 375,
+   "bsw": 375,
+   "off": [],
+   "n": 0
+  },
+  {
+   "p": "causes",
+   "lab": "1280",
+   "sw": 1280,
+   "cw": 1280,
+   "bsw": 1280,
+   "off": [],
+   "n": 0
+  },
+  {
+   "p": "causes",
+   "lab": "1280@200%",
+   "sw": 640,
+   "cw": 640,
+   "bsw": 640,
+   "off": [],
+   "n": 0
+  },
+  {
+   "p": "solutions",
+   "lab": "375",
+   "sw": 375,
+   "cw": 375,
+   "bsw": 375,
+   "off": [],
+   "n": 0
+  },
+  {
+   "p": "solutions",
+   "lab": "1280",
+   "sw": 1280,
+   "cw": 1280,
+   "bsw": 1280,
+   "off": [],
+   "n": 0
+  },
+  {
+   "p": "solutions",
+   "lab": "1280@200%",
+   "sw": 640,
+   "cw": 640,
+   "bsw": 640,
+   "off": [],
+   "n": 0
+  }
+ ],
+ "text": {
+  "index": {
+   "lang": "en-AU",
+   "title": "Beyond the Road Toll — Australian Road Trauma Investigation (2011–2021)",
+   "tables": 0,
+   "tableInfo": [],
+   "details": 0,
+   "sr_only": 28,
+   "svgs": [
+    {
+     "id": null,
+     "cls": "",
+     "parent": "nav-toggle-story",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "nav-toggle-solutions",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "nav-toggle-causes",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "ch1-svg",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 605,
+     "h": 375
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "ch1-units",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 419,
+     "h": 172
+    },
+    {
+     "id": null,
+     "cls": "c2-heat",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 605,
+     "h": 274
+    },
+    {
+     "id": null,
+     "cls": "c2-scale",
+     "parent": "c2-legend",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 288,
+     "h": 40
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 419,
+     "h": 293
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 501
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 486
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 605,
+     "h": 351
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 419,
+     "h": 382
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 358
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 328
+    }
+   ],
+   "imgs": [
+    {
+     "src": "img/photos/hero-street.jpg",
+     "alt": "Photograph of Swanston Street in Melbourne showing pedestrians, a cyclist, and a tram sharing the streetscape.",
+     "role": null
+    },
+    {
+     "src": "img/photos/ch1-hospital.jpg",
+     "alt": "Photograph of a physiotherapist treating a patient's leg during rehabilitation.",
+     "role": null
+    },
+    {
+     "src": "img/photos/ch2-cyclist.jpg",
+     "alt": "Photograph of Melbourne's Capital City Trail shared path lined with trees.",
+     "role": null
+    },
+    {
+     "src": "img/photos/ch3-pedestrian.jpg",
+     "alt": "Photograph of a pedestrian zebra crossing with safety barrier in Queensland.",
+     "role": null
+    },
+    {
+     "src": "img/photos/ch4-lockdown.jpg",
+     "alt": "Photograph of an empty St Georges Road in Thornbury, Melbourne during the 2020 COVID-19 lockdown.",
+     "role": null
+    },
+    {
+     "src": "img/photos/ch5-outback.jpg",
+     "alt": "Photograph of the remote Great Central Road in outback Western Australia with red-earth shoulders.",
+     "role": null
+    }
+   ],
+   "heads": [
+    {
+     "l": 1,
+     "t": "Beyond the Road Toll",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Between 2011 and 2021 the road toll fell. The injury toll di",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Deaths down 11.5%, admissions up 16% (2011–2021)",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "For every road death in 2021, 35 people were admitted to hos",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Cycling injuries have more than doubled among over-65s.",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Cyclists over 65 show the biggest rise, even per person",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Cyclists aged 65–74: 240 admitted in 2011, 749 in 2021",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Pedestrians are 1 in 14 of the injured, but 1 in 4 of those ",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Pedestrians: 7% of admissions, 26% of deaths in hospital",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Pedestrians aged 75+: 61 deaths per 1,000 admitted, against ",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "In the month Australia locked down, crash admissions fell by",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "April 2020: a third fewer crash admissions",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "In April 2020 every road user fell except cyclists (+16%)",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "First Nations crash hospitalisations rose from level in 2011",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "First Nations recorded hospitalisations are 1.5 times the ra",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Pedestrians are 11% of First Nations hospitalisations, 6% of",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Safer cars solved half the road toll. Unprotected Australian",
+     "vis": true
+    }
+   ],
+   "skips": [],
+   "landmarks": [
+    "header",
+    "nav[aria-label=\"Main\"]",
+    "nav[aria-label=\"Chapters in this story\"]",
+    "main",
+    "header",
+    "nav[aria-label=\"The 5-part investigation arc\"]",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "nav[aria-label=\"Explore the rest of this investigation\"]",
+    "footer"
+   ],
+   "targets": [
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Skip to the investigation",
+     "cls": "skip-link",
+     "w": 184.5,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Beyond the Road Toll",
+     "cls": "brand",
+     "w": 159.5,
+     "h": 29.4,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Investigation",
+     "cls": "",
+     "w": 98.7,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "More in Investigation",
+     "cls": "nav-sub-toggle",
+     "w": 34,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Solutions",
+     "cls": "",
+     "w": 74.8,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "More in Solutions",
+     "cls": "nav-sub-toggle",
+     "w": 34,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Behind the Data",
+     "cls": "",
+     "w": 116.5,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "More in Behind the Data",
+     "cls": "nav-sub-toggle",
+     "w": 34,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "01 Paradox",
+     "cls": "",
+     "w": 89.2,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "02 Over-65s",
+     "cls": "",
+     "w": 94.6,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "03 Severity",
+     "cls": "",
+     "w": 89,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "04 Lockdown",
+     "cls": "",
+     "w": 99.6,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "05 Equity",
+     "cls": "",
+     "w": 77.9,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "→ Verdict",
+     "cls": "",
+     "w": 77.6,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": "switch",
+     "text": "Dark theme",
+     "cls": "theme-switch",
+     "w": 126.8,
+     "h": 32,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "01The ParadoxAre our roads really gettin",
+     "cls": "",
+     "w": 218.4,
+     "h": 96.3,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "02Changing WardsWho is supplying the ris",
+     "cls": "",
+     "w": 218.4,
+     "h": 96.3,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "03Hidden LethalityWhich crashes hit the ",
+     "cls": "",
+     "w": 218.4,
+     "h": 96.3,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "04The 2020 TestWhat happened when traffi",
+     "cls": "",
+     "w": 218.4,
+     "h": 96.3,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "05Left BehindAre the roads equally safe ",
+     "cls": "",
+     "w": 218.4,
+     "h": 96.3,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Counts",
+     "cls": "",
+     "w": 68.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Per 100,000",
+     "cls": "",
+     "w": 96.6,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Previous year",
+     "cls": "ch1-step",
+     "w": 44,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Next year",
+     "cls": "ch1-step",
+     "w": 44,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "select",
+     "role": null,
+     "text": "PedestrianCyclistMotorcyclistCar driverC",
+     "cls": "",
+     "w": 153,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "select",
+     "role": null,
+     "text": "0–78–1617–2526–3940–6465–7475+",
+     "cls": "",
+     "w": 150,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Counts",
+     "cls": "",
+     "w": 68.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Per person",
+     "cls": "",
+     "w": 89.8,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Deaths in hospital",
+     "cls": "",
+     "w": 135.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Days in hospital",
+     "cls": "",
+     "w": 119.7,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "select",
+     "role": null,
+     "text": "Car driverCar passengerMotorcyclistCycli",
+     "cls": "",
+     "w": 153,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "All road users",
+     "cls": "",
+     "w": 100.7,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Car driver",
+     "cls": "",
+     "w": 75.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Car passenger",
+     "cls": "",
+     "w": 102.6,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Motorcyclist",
+     "cls": "",
+     "w": 91,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Cyclist",
+     "cls": "",
+     "w": 58.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Pedestrian",
+     "cls": "",
+     "w": 81.2,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "select",
+     "role": null,
+     "text": "JanuaryFebruaryMarchAprilMayJuneJulyAugu",
+     "cls": "c4-month-select",
+     "w": 132,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Per 100,000",
+     "cls": "",
+     "w": 99,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Index (2011 = 100)",
+     "cls": "",
+     "w": 130.4,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "By road user",
+     "cls": "",
+     "w": 101.5,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "By where they live",
+     "cls": "",
+     "w": 134.6,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "First Nations",
+     "cls": "ch5-hl-btn",
+     "w": 128.7,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Non-Indigenous",
+     "cls": "ch5-hl-btn",
+     "w": 147.4,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Part II · What Lowers the Toll Solutions",
+     "cls": "next-card",
+     "w": 560,
+     "h": 131,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Part III · Behind the Data (4 Checks) Be",
+     "cls": "next-card",
+     "w": 560,
+     "h": 131,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Investigation",
+     "cls": "",
+     "w": 77.3,
+     "h": 15,
+     "inline": true
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Solutions",
+     "cls": "",
+     "w": 56.9,
+     "h": 15,
+     "inline": true
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Behind the Data",
+     "cls": "",
+     "w": 96.5,
+     "h": 15,
+     "inline": true
+    }
+   ],
+   "ariaLive": 7,
+   "h1count": 1
+  },
+  "causes": {
+   "lang": "en-AU",
+   "title": "Behind the Data — Beyond the Road Toll",
+   "tables": 0,
+   "tableInfo": [],
+   "details": 0,
+   "sr_only": 27,
+   "svgs": [
+    {
+     "id": null,
+     "cls": "",
+     "parent": "nav-toggle-story",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "nav-toggle-solutions",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "nav-toggle-causes",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 234
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 354
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 605,
+     "h": 375
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 419,
+     "h": 350
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 342
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 300
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 230
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 234
+    }
+   ],
+   "imgs": [],
+   "heads": [
+    {
+     "l": 1,
+     "t": "Behind the Data",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Population growth explains 93% of the rise. Riders supply 75",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Population growth accounts for +5,096 of the +5,472 rise",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Cyclists, drivers and motorcyclists supplied the net rise",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Outside NSW and Victoria, per-person rates rose 21%",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Excluding NSW and Victoria, the rate climbed from 142.0 to 1",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Change in per-person rate, 2011 to 2021, by jurisdiction",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Most of April 2020’s drop was hospital-wide; the cyclist sur",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "April 2020 vs April 2019: traffic crashes beside other hospi",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "April–December 2020 cyclist rise (+1,238): non-collision fal",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "After population and recording checks, 57–76% of the rise su",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "How much of the +1,053 rise in First Nations admissions rema",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Age-standardised rate ratio (First Nations vs non-Indigenous",
+     "vis": true
+    }
+   ],
+   "skips": [],
+   "landmarks": [
+    "header",
+    "nav[aria-label=\"Main\"]",
+    "nav[aria-label=\"Checks on this page\"]",
+    "main",
+    "header",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "nav[aria-label=\"Continue reading\"]",
+    "footer"
+   ],
+   "targets": [
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Skip to behind the data",
+     "cls": "skip-link",
+     "w": 178.2,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Beyond the Road Toll",
+     "cls": "brand",
+     "w": 159.5,
+     "h": 29.4,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Investigation",
+     "cls": "",
+     "w": 96.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "More in Investigation",
+     "cls": "nav-sub-toggle",
+     "w": 34,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Solutions",
+     "cls": "",
+     "w": 74.8,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "More in Solutions",
+     "cls": "nav-sub-toggle",
+     "w": 34,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Behind the Data",
+     "cls": "",
+     "w": 118.5,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "More in Behind the Data",
+     "cls": "nav-sub-toggle",
+     "w": 34,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "01 Decomposition",
+     "cls": "",
+     "w": 129.7,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "02 State rules",
+     "cls": "",
+     "w": 104.4,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "03 April 2020",
+     "cls": "",
+     "w": 102.6,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "04 First Nations",
+     "cls": "",
+     "w": 115.3,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": "switch",
+     "text": "Dark theme",
+     "cls": "theme-switch",
+     "w": 126.8,
+     "h": 32,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Share of net rise (%)",
+     "cls": "",
+     "w": 149.4,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Admissions change",
+     "cls": "",
+     "w": 141.2,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "select",
+     "role": null,
+     "text": "Tas (+47.2%)NT (+45.1%)Qld (+41.8%)Excl ",
+     "cls": "",
+     "w": 211,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "April 2020",
+     "cls": "",
+     "w": 90.7,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Mar–Jun 2020",
+     "cls": "",
+     "w": 109.8,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "2020 rise (counts)",
+     "cls": "",
+     "w": 136.8,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "2021 vs 2019 (%)",
+     "cls": "",
+     "w": 125.1,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Count rise bounds",
+     "cls": "",
+     "w": 136.1,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Per-person bounds (%)",
+     "cls": "",
+     "w": 162.1,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Age-standardised ratio",
+     "cls": "",
+     "w": 167.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Surviving rise by area",
+     "cls": "",
+     "w": 154.6,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Part I · Read the Story The 5-Part Inves",
+     "cls": "next-card",
+     "w": 560,
+     "h": 131,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Part II · What Works Solutions & Persona",
+     "cls": "next-card",
+     "w": 560,
+     "h": 131,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Investigation",
+     "cls": "",
+     "w": 77.3,
+     "h": 15,
+     "inline": true
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Solutions",
+     "cls": "",
+     "w": 56.9,
+     "h": 15,
+     "inline": true
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Behind the Data",
+     "cls": "",
+     "w": 96.5,
+     "h": 15,
+     "inline": true
+    }
+   ],
+   "ariaLive": 5,
+   "h1count": 1
+  },
+  "solutions": {
+   "lang": "en-AU",
+   "title": "Solutions & Actions — Beyond the Road Toll",
+   "tables": 0,
+   "tableInfo": [],
+   "details": 0,
+   "sr_only": 27,
+   "svgs": [
+    {
+     "id": null,
+     "cls": "",
+     "parent": "nav-toggle-story",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "nav-toggle-solutions",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "nav-toggle-causes",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "nav-chev",
+     "parent": "nav-last",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 651,
+     "h": 398
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 372,
+     "h": 196
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "panel-chart",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": null,
+     "title": null,
+     "desc": null,
+     "w": 512,
+     "h": 236
+    },
+    {
+     "id": null,
+     "cls": "",
+     "parent": "s3-ebike-mini",
+     "role": null,
+     "aria_label": null,
+     "labelledby": null,
+     "hidden": "true",
+     "title": null,
+     "desc": null,
+     "w": 482,
+     "h": 180
+    }
+   ],
+   "imgs": [
+    {
+     "src": "img/photos/solutions-street.jpg",
+     "alt": "Photograph of the separated cycleway and raised pedestrian crossing along Campbell Road in Sydney, Australia.",
+     "role": null
+    }
+   ],
+   "heads": [
+    {
+     "l": 1,
+     "t": "What Lowers the Toll",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "What the top-ranked evidence looks like on real Australian s",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Even at half reach, no single measure cuts admissions over a",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Target-group admissions a year and scenario ranges averted",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Ten target groups overlap: 70.1% covered uniquely, 29.9% out",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Lower speeds and Safe System roads rank first — backed by li",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Ranked platform (M1–M11 and E1)",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "M1: Lower speeds with physical calming",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "Ageing lifts older-rider and pedestrian trauma by 37.5% at c",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "If 2019–21 rates stay the same, 65+ pedestrian and cyclist a",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Post-2021 risks missing from our 2011–21 dataset",
+     "vis": true
+    },
+    {
+     "l": 4,
+     "t": "E-bikes",
+     "vis": true
+    },
+    {
+     "l": 4,
+     "t": "E-scooters",
+     "vis": true
+    },
+    {
+     "l": 4,
+     "t": "Vehicle size (SUVs)",
+     "vis": true
+    },
+    {
+     "l": 2,
+     "t": "What you can do today — filtered by how you travel",
+     "vis": true
+    },
+    {
+     "l": 3,
+     "t": "Common advice the injury evidence does not back",
+     "vis": true
+    }
+   ],
+   "skips": [],
+   "landmarks": [
+    "header",
+    "nav[aria-label=\"Main\"]",
+    "nav[aria-label=\"Sections on this page\"]",
+    "main",
+    "header",
+    "section[labelledby]",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "header",
+    "footer",
+    "section[labelledby]",
+    "aside[aria-label=\"Common advice with weak injury evidence\"]",
+    "nav[aria-label=\"Continue reading\"]",
+    "footer"
+   ],
+   "targets": [
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Skip to solutions",
+     "cls": "skip-link",
+     "w": 136,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Beyond the Road Toll",
+     "cls": "brand",
+     "w": 159.5,
+     "h": 29.4,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Investigation",
+     "cls": "",
+     "w": 96.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "More in Investigation",
+     "cls": "nav-sub-toggle",
+     "w": 34,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Solutions",
+     "cls": "",
+     "w": 76.5,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "More in Solutions",
+     "cls": "nav-sub-toggle",
+     "w": 34,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Behind the Data",
+     "cls": "",
+     "w": 116.5,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "More in Behind the Data",
+     "cls": "nav-sub-toggle",
+     "w": 34,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "01 Street Fixes",
+     "cls": "",
+     "w": 113.2,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "02 Size of Prize",
+     "cls": "",
+     "w": 112,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "03 Top Measures",
+     "cls": "",
+     "w": 121.6,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "04 2031 Outlook",
+     "cls": "",
+     "w": 118.2,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "05 Personal Guide",
+     "cls": "",
+     "w": 129.3,
+     "h": 40,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": "switch",
+     "text": "Dark theme",
+     "cls": "theme-switch",
+     "w": 126.8,
+     "h": 32,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Inspect M1: Lower speeds (40 km/h) with ",
+     "cls": "street-pin",
+     "w": 130.6,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Inspect M6: Pedestrian AEB vehicles",
+     "cls": "street-pin",
+     "w": 124,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Inspect M4: Separated cycle routes",
+     "cls": "street-pin",
+     "w": 168.7,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Inspect M7: Safer crossings & walk times",
+     "cls": "street-pin",
+     "w": 144,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Inspect M2: Safe System road upgrades",
+     "cls": "street-pin",
+     "w": 189.8,
+     "h": 38,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "25% reach",
+     "cls": "",
+     "w": 91.1,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "50% reach",
+     "cls": "",
+     "w": 89.7,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Admissions",
+     "cls": "",
+     "w": 95.4,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Bed days",
+     "cls": "",
+     "w": 79.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Social cost ($m)",
+     "cls": "",
+     "w": 122,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Do First · E1 Link injury & exposure dat",
+     "cls": "top3-card",
+     "w": 230.7,
+     "h": 121.4,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Rank 1= · M1 30–40 km/h + physical calmi",
+     "cls": "top3-card",
+     "w": 230.7,
+     "h": 121.4,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Rank 1= · M2 Safe System rural upgrades ",
+     "cls": "top3-card",
+     "w": 230.7,
+     "h": 121.4,
+     "inline": false
+    },
+    {
+     "tag": "select",
+     "role": null,
+     "text": "All levelsFederalStateCouncilHealthCommu",
+     "cls": "",
+     "w": 134,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "select",
+     "role": null,
+     "text": "All chaptersChapter 1Chapter 2Chapter 3C",
+     "cls": "",
+     "w": 138,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Do firstE1 · Measure serious injury & ex",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "1=M1 · Lower speeds with physical calmin",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "1=M2 · Safe System road upgradesRoundabo",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "3=M4 · Separated, connected cycle routes",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "3=M7 · Safer crossings & walk timesRefug",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "3=M9 · Post-crash care & remote retrieva",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "6M3 · Camera enforcement at full strengt",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "7M11 · Child restraints via Aboriginal s",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "8M6 · Vehicle safety & faster fleet turn",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "9M5 · Path hazard audits & upkeepFix bro",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "10M8 · Community-controlled licensing & ",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 86.3,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "11M10 · Falls prevention & older-rider s",
+     "cls": "s2-btn",
+     "w": 605,
+     "h": 68.7,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "65+ totals (with ABS range)",
+     "cls": "",
+     "w": 195.5,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "By age band (65–74, 75+)",
+     "cls": "",
+     "w": 178.3,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "All groups",
+     "cls": "",
+     "w": 91.4,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Drivers",
+     "cls": "",
+     "w": 71.7,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Older riders & walkers",
+     "cls": "",
+     "w": 164.2,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Cyclists",
+     "cls": "",
+     "w": 77.2,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Parents",
+     "cls": "",
+     "w": 75.4,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "button",
+     "role": null,
+     "text": "Anyone / civic",
+     "cls": "",
+     "w": 112.4,
+     "h": 44,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Part I · Read the Story The 5-Part Inves",
+     "cls": "next-card",
+     "w": 560,
+     "h": 131,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Part III · Stress-Test the Numbers Behin",
+     "cls": "next-card",
+     "w": 560,
+     "h": 131,
+     "inline": false
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Investigation",
+     "cls": "",
+     "w": 77.3,
+     "h": 15,
+     "inline": true
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Solutions",
+     "cls": "",
+     "w": 56.9,
+     "h": 15,
+     "inline": true
+    },
+    {
+     "tag": "a",
+     "role": null,
+     "text": "Behind the Data",
+     "cls": "",
+     "w": 96.5,
+     "h": 15,
+     "inline": true
+    }
+   ],
+   "ariaLive": 4,
+   "h1count": 1
+  }
+ },
+ "kbd": {
+  "skip": {
+   "href": "#main",
+   "text": "Skip to the investigation"
+  },
+  "order": [
+   {
+    "n": 1,
+    "tag": "a",
+    "role": null,
+    "text": "Skip to the investigation",
+    "id": null,
+    "cls": "skip-link",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 185,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 2,
+    "tag": "a",
+    "role": null,
+    "text": "Beyond the Road Toll",
+    "id": null,
+    "cls": "brand",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 160,
+    "h": 29,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 3,
+    "tag": "a",
+    "role": null,
+    "text": "Investigation",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "rgb(184, 41, 30) 0px -2px 0px 0px inset",
+    "w": 99,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 4,
+    "tag": "button",
+    "role": null,
+    "text": "More in Investigation",
+    "id": "nav-toggle-story",
+    "cls": "nav-sub-toggle",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 34,
+    "h": 38,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 5,
+    "tag": "a",
+    "role": null,
+    "text": "Solutions",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 75,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 6,
+    "tag": "button",
+    "role": null,
+    "text": "More in Solutions",
+    "id": "nav-toggle-solutions",
+    "cls": "nav-sub-toggle",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 34,
+    "h": 38,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 7,
+    "tag": "a",
+    "role": null,
+    "text": "Behind the Data",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 117,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 8,
+    "tag": "button",
+    "role": null,
+    "text": "More in Behind the Data",
+    "id": "nav-toggle-causes",
+    "cls": "nav-sub-toggle",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 34,
+    "h": 38,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 9,
+    "tag": "a",
+    "role": null,
+    "text": "01 Paradox",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 89,
+    "h": 40,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 10,
+    "tag": "a",
+    "role": null,
+    "text": "02 Over-65s",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 95,
+    "h": 40,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 11,
+    "tag": "a",
+    "role": null,
+    "text": "03 Severity",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 89,
+    "h": 40,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 12,
+    "tag": "a",
+    "role": null,
+    "text": "04 Lockdown",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 100,
+    "h": 40,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 13,
+    "tag": "a",
+    "role": null,
+    "text": "05 Equity",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 78,
+    "h": 40,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 14,
+    "tag": "a",
+    "role": null,
+    "text": "→ Verdict",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 78,
+    "h": 40,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 15,
+    "tag": "button",
+    "role": "switch",
+    "text": "Dark theme",
+    "id": "theme-toggle",
+    "cls": "theme-switch",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 127,
+    "h": 32,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 16,
+    "tag": "a",
+    "role": null,
+    "text": "01The ParadoxAre our roads really getting saf",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 218,
+    "h": 96,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 17,
+    "tag": "a",
+    "role": null,
+    "text": "02Changing WardsWho is supplying the rise in ",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 218,
+    "h": 96,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 18,
+    "tag": "a",
+    "role": null,
+    "text": "03Hidden LethalityWhich crashes hit the body ",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 218,
+    "h": 96,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 19,
+    "tag": "a",
+    "role": null,
+    "text": "04The 2020 TestWhat happened when traffic van",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 218,
+    "h": 96,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 20,
+    "tag": "a",
+    "role": null,
+    "text": "05Left BehindAre the roads equally safe for e",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 218,
+    "h": 96,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 21,
+    "tag": "button",
+    "role": null,
+    "text": "Counts",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "-3px",
+    "shadow": "none",
+    "w": 68,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 22,
+    "tag": "rect",
+    "role": "group",
+    "text": "Year selector, selected year 2021. Left and r",
+    "id": null,
+    "cls": "ch1-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 477,
+    "h": 301,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 23,
+    "tag": "button",
+    "role": null,
+    "text": "Previous year",
+    "id": null,
+    "cls": "ch1-step",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 44,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 24,
+    "tag": "select",
+    "role": null,
+    "text": "PedestrianCyclistMotorcyclistCar driverCar pa",
+    "id": "c2-roaduser",
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 153,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 25,
+    "tag": "select",
+    "role": null,
+    "text": "0–78–1617–2526–3940–6465–7475+",
+    "id": "c2-age",
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 150,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 26,
+    "tag": "button",
+    "role": null,
+    "text": "Counts",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "-3px",
+    "shadow": "none",
+    "w": 68,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 27,
+    "tag": "g",
+    "role": "button",
+    "text": "Cyclists aged 65–74. 2011–13 average: 281.0 a",
+    "id": null,
+    "cls": "c2-cell",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 67,
+    "h": 46,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 28,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2011: 240 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 29,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2012: 282 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 30,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2013: 321 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 31,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2014: 389 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 32,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2015: 400 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 33,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2016: 480 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 34,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2017: 486 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 35,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2018: 510 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 36,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2019: 565 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 37,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2020: 693 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 38,
+    "tag": "rect",
+    "role": "img",
+    "text": "Cyclists aged 65–74. 2021: 749 admitted",
+    "id": null,
+    "cls": "c2-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 35,
+    "h": 201,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 39,
+    "tag": "button",
+    "role": null,
+    "text": "Deaths in hospital",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "-3px",
+    "shadow": "none",
+    "w": 135,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 40,
+    "tag": "select",
+    "role": null,
+    "text": "Car driverCar passengerMotorcyclistCyclistPed",
+    "id": "ch3-ru",
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 153,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 41,
+    "tag": "g",
+    "role": "button",
+    "text": "Pedestrian: 7.3% of admissions, 26.4% of deat",
+    "id": null,
+    "cls": "c3a-row is-sel",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 512,
+    "h": 91,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 42,
+    "tag": "g",
+    "role": "img",
+    "text": "Age 0–7. Pedestrians: 16.0 per 1,000 (95% int",
+    "id": null,
+    "cls": "c3b-row",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 512,
+    "h": 58,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 43,
+    "tag": "button",
+    "role": null,
+    "text": "All road users",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "-3px",
+    "shadow": "none",
+    "w": 101,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 44,
+    "tag": "select",
+    "role": null,
+    "text": "JanuaryFebruaryMarchAprilMayJuneJulyAugustSep",
+    "id": "c4-month-select",
+    "cls": "c4-month-select",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 132,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 45,
+    "tag": "rect",
+    "role": "slider",
+    "text": "Month, chart A",
+    "id": null,
+    "cls": "c4-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "1px",
+    "shadow": "none",
+    "w": 519,
+    "h": 285,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 46,
+    "tag": "g",
+    "role": "button",
+    "text": "All road users. April 2019: 3,488. April 2020",
+    "id": null,
+    "cls": "c4-refg is-sel",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 139,
+    "h": 332,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 47,
+    "tag": "g",
+    "role": "button",
+    "text": "Pedestrian. April 2019: 264. April 2020: 106.",
+    "id": null,
+    "cls": "c4-row",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 419,
+    "h": 54,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 48,
+    "tag": "g",
+    "role": "button",
+    "text": "Car passenger. April 2019: 431. April 2020: 2",
+    "id": null,
+    "cls": "c4-row",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 419,
+    "h": 54,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 49,
+    "tag": "g",
+    "role": "button",
+    "text": "Car driver. April 2019: 1,117. April 2020: 63",
+    "id": null,
+    "cls": "c4-row",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 419,
+    "h": 54,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 50,
+    "tag": "g",
+    "role": "button",
+    "text": "Motorcyclist. April 2019: 805. April 2020: 50",
+    "id": null,
+    "cls": "c4-row",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 419,
+    "h": 54,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 51,
+    "tag": "g",
+    "role": "button",
+    "text": "Cyclist. April 2019: 667. April 2020: 773. Ch",
+    "id": null,
+    "cls": "c4-row",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 419,
+    "h": 54,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 52,
+    "tag": "button",
+    "role": null,
+    "text": "Per 100,000",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "-3px",
+    "shadow": "none",
+    "w": 99,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 53,
+    "tag": "button",
+    "role": null,
+    "text": "By road user",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "-3px",
+    "shadow": "none",
+    "w": 101,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 54,
+    "tag": "rect",
+    "role": "group",
+    "text": "Chart A plot area. Left and right arrow keys ",
+    "id": null,
+    "cls": "ch5-hit",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 363,
+    "h": 284,
+    "svgChild": true,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 55,
+    "tag": "button",
+    "role": null,
+    "text": "First Nations",
+    "id": null,
+    "cls": "ch5-hl-btn",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 129,
+    "h": 38,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 56,
+    "tag": "button",
+    "role": null,
+    "text": "Non-Indigenous",
+    "id": null,
+    "cls": "ch5-hl-btn",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 147,
+    "h": 38,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 57,
+    "tag": "g",
+    "role": "img",
+    "text": "Car occupant. First Nations: 54.5% (6,341 hos",
+    "id": null,
+    "cls": "ch5-row",
+    "outline": "none 3px rgb(18, 18, 18)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 512,
+    "h": 64,
+    "svgChild": true,
+    "focusVisibleIndicator": false
+   },
+   {
+    "n": 58,
+    "tag": "a",
+    "role": null,
+    "text": "Part II · What Lowers the Toll Solutions & Pe",
+    "id": null,
+    "cls": "next-card",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 560,
+    "h": 131,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 59,
+    "tag": "a",
+    "role": null,
+    "text": "Part III · Behind the Data (4 Checks) Behind ",
+    "id": null,
+    "cls": "next-card",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 560,
+    "h": 131,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 60,
+    "tag": "a",
+    "role": null,
+    "text": "Investigation",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 77,
+    "h": 15,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 61,
+    "tag": "a",
+    "role": null,
+    "text": "Solutions",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 57,
+    "h": 15,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 62,
+    "tag": "a",
+    "role": null,
+    "text": "Behind the Data",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 96,
+    "h": 15,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 63,
+    "none": true
+   },
+   {
+    "n": 64,
+    "tag": "a",
+    "role": null,
+    "text": "Skip to the investigation",
+    "id": null,
+    "cls": "skip-link",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 185,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 65,
+    "tag": "a",
+    "role": null,
+    "text": "Beyond the Road Toll",
+    "id": null,
+    "cls": "brand",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 160,
+    "h": 29,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 66,
+    "tag": "a",
+    "role": null,
+    "text": "Investigation",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "rgb(184, 41, 30) 0px -2px 0px 0px inset",
+    "w": 99,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 67,
+    "tag": "button",
+    "role": null,
+    "text": "More in Investigation",
+    "id": "nav-toggle-story",
+    "cls": "nav-sub-toggle",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 34,
+    "h": 38,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 68,
+    "tag": "a",
+    "role": null,
+    "text": "Solutions",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 75,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 69,
+    "tag": "button",
+    "role": null,
+    "text": "More in Solutions",
+    "id": "nav-toggle-solutions",
+    "cls": "nav-sub-toggle",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 34,
+    "h": 38,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   },
+   {
+    "n": 70,
+    "tag": "a",
+    "role": null,
+    "text": "Behind the Data",
+    "id": null,
+    "cls": "",
+    "outline": "solid 3px rgb(11, 79, 138)",
+    "outOff": "2px",
+    "shadow": "none",
+    "w": 117,
+    "h": 44,
+    "svgChild": false,
+    "focusVisibleIndicator": true
+   }
+  ],
+  "trapSuspected": true,
+  "skipTest": {
+   "sk": {
+    "focus": "skip-link",
+    "text": "Skip to the investigation",
+    "rect": "{\"x\":28,\"y\":-7354,\"width\":184.546875,\"height\":44,\"top\":-7354,\"right\":212.546875,\"bottom\":-7310,\"left\":28}"
+   },
+   "after": {
+    "hash": "#main",
+    "active": "BODY",
+    "mainTop": -1859
+   }
+  },
+  "controls": [
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Skip to the investigation",
+    "cls": "skip-link",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Beyond the Road Toll",
+    "cls": "brand",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Investigation",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": null,
+    "text": "More in Investigation",
+    "cls": "nav-sub-toggle",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Solutions",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": null,
+    "text": "More in Solutions",
+    "cls": "nav-sub-toggle",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Behind the Data",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": null,
+    "text": "More in Behind the Data",
+    "cls": "nav-sub-toggle",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "01 Paradox",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "02 Over-65s",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "03 Severity",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "04 Lockdown",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "05 Equity",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "→ Verdict",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": "switch",
+    "tabindex": null,
+    "text": "Dark theme",
+    "cls": "theme-switch",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "01The ParadoxAre our roads really g",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "02Changing WardsWho is supplying th",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "03Hidden LethalityWhich crashes hit",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "04The 2020 TestWhat happened when t",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "05Left BehindAre the roads equally ",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "0",
+    "text": "Counts",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "Per 100,000",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": null,
+    "text": "Previous year",
+    "cls": "ch1-step",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": null,
+    "text": "Next year",
+    "cls": "ch1-step",
+    "inSvg": false
+   },
+   {
+    "tag": "select",
+    "role": null,
+    "tabindex": null,
+    "text": "PedestrianCyclistMotorcyclistCar dr",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "select",
+    "role": null,
+    "tabindex": null,
+    "text": "0–78–1617–2526–3940–6465–7475+",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "0",
+    "text": "Counts",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "Per person",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "0",
+    "text": "Deaths in hospital",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "Days in hospital",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "select",
+    "role": null,
+    "tabindex": null,
+    "text": "Car driverCar passengerMotorcyclist",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "0",
+    "text": "All road users",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "Car driver",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "Car passenger",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "Motorcyclist",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "Cyclist",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "Pedestrian",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "select",
+    "role": null,
+    "tabindex": null,
+    "text": "JanuaryFebruaryMarchAprilMayJuneJul",
+    "cls": "c4-month-select",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "0",
+    "text": "Per 100,000",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "Index (2011 = 100)",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "0",
+    "text": "By road user",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": "-1",
+    "text": "By where they live",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": null,
+    "text": "First Nations",
+    "cls": "ch5-hl-btn",
+    "inSvg": false
+   },
+   {
+    "tag": "button",
+    "role": null,
+    "tabindex": null,
+    "text": "Non-Indigenous",
+    "cls": "ch5-hl-btn",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Part II · What Lowers the Toll Solu",
+    "cls": "next-card",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Part III · Behind the Data (4 Check",
+    "cls": "next-card",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Investigation",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Solutions",
+    "cls": "",
+    "inSvg": false
+   },
+   {
+    "tag": "a",
+    "role": null,
+    "tabindex": null,
+    "text": "Behind the Data",
+    "cls": "",
+    "inSvg": false
+   }
+  ]
+ },
+ "rm": {
+  "rm": true,
+  "dur": 0,
+  "scrollBehavior": "auto",
+  "anims": 0,
+  "transDurSample": [
+   "1e-05s",
+   "1e-05s",
+   "1e-05s",
+   "1e-05s",
+   "1e-05s",
+   "1e-05s",
+   "1e-05s",
+   "1e-05s",
+   "1e-05s",
+   "1e-05s"
+  ]
+ }
+}

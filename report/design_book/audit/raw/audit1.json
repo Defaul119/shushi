@@ -1,0 +1,162 @@
+{
+ "axe": [
+  {
+   "key": "index_375_light",
+   "dt": "light",
+   "wcag": [
+    "label-content-name-mismatch:11"
+   ],
+   "best": []
+  },
+  {
+   "key": "index_375_dark",
+   "dt": "dark",
+   "wcag": [
+    "label-content-name-mismatch:11"
+   ],
+   "best": []
+  },
+  {
+   "key": "index_1280_light",
+   "dt": "light",
+   "wcag": [
+    "label-content-name-mismatch:11"
+   ],
+   "best": []
+  },
+  {
+   "key": "index_1280_dark",
+   "dt": "dark",
+   "wcag": [
+    "label-content-name-mismatch:11"
+   ],
+   "best": []
+  },
+  {
+   "key": "causes_375_light",
+   "dt": "light",
+   "wcag": [
+    "label-content-name-mismatch:9"
+   ],
+   "best": []
+  },
+  {
+   "key": "causes_375_dark",
+   "dt": "dark",
+   "wcag": [
+    "label-content-name-mismatch:9"
+   ],
+   "best": []
+  },
+  {
+   "key": "causes_1280_light",
+   "dt": "light",
+   "wcag": [
+    "label-content-name-mismatch:9"
+   ],
+   "best": []
+  },
+  {
+   "key": "causes_1280_dark",
+   "dt": "dark",
+   "wcag": [
+    "label-content-name-mismatch:9"
+   ],
+   "best": []
+  },
+  {
+   "key": "solutions_375_light",
+   "dt": "light",
+   "wcag": [],
+   "best": []
+  },
+  {
+   "key": "solutions_375_dark",
+   "dt": "dark",
+   "wcag": [
+    "color-contrast:5"
+   ],
+   "best": []
+  },
+  {
+   "key": "solutions_1280_light",
+   "dt": "light",
+   "wcag": [
+    "label-content-name-mismatch:4"
+   ],
+   "best": []
+  },
+  {
+   "key": "solutions_1280_dark",
+   "dt": "dark",
+   "wcag": [
+    "color-contrast:5",
+    "label-content-name-mismatch:4"
+   ],
+   "best": []
+  }
+ ],
+ "console": [
+  {
+   "key": "index_375_light",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "index_375_dark",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "index_1280_light",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "index_1280_dark",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "causes_375_light",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "causes_375_dark",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "causes_1280_light",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "causes_1280_dark",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "solutions_375_light",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "solutions_375_dark",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "solutions_1280_light",
+   "errs": [],
+   "fails": []
+  },
+  {
+   "key": "solutions_1280_dark",
+   "errs": [],
+   "fails": []
+  }
+ ],
+ "overflow": []
+}

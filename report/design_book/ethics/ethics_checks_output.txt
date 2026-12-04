@@ -1,0 +1,358 @@
+
+====================================================================================================
+CHECK 1A. Small cells in every CSV the site publishes (website/data/*.csv, website/data/research/*.csv)
+====================================================================================================
+CSV files published: 23  (ch1_trend.csv, ch2_age_roaduser.csv, ch4_monthly.csv, ch4_state_cyclists.csv, ch5_first_nations_profile.csv, ch5_first_nations_trend.csv, research/T4_projection_out.csv, research/c11_did_cause.csv, research/c11_did_road_user.csv, research/c12_cyclists_counterparty.csv, research/c2_decomposition.csv, research/c2_shift_road_user.csv, research/c3_state_rates.csv, research/c5x_asr.csv, research/c5x_bound_perperson.csv, research/c5x_bound_remoteness.csv, research/c5x_bound_steps.csv, research/sol_burden_summary.csv, research/sol_indicators.csv, research/sol_scenarios.csv, research/sol_union.csv, research/t2_scenarios_costs_averted.csv, severity.csv)
+
+--- ch1_trend.csv   rows=11  count cols=['hosp', 'cases', 'died', 'road_deaths']
+    derived cols (rates/shares/%): ['hosp_per_100k', 'deaths_per_100k', 'hosp_per_death']
+    count cells=44  min=0.0  zeros=1  cells 1-4=0  cells 5-9=0
+
+--- ch2_age_roaduser.csv   rows=35  count cols=2011..2021
+    derived cols (rates/shares/%): ['avg_2011_13', 'avg_2019_21', 'pct_change_3yr', 'rate_change_3yr']
+    count cells=385  min=0.0  zeros=1  cells 1-4=6  cells 5-9=4
+      1-4 : 0-7 | Car driver [2012]=2
+      1-4 : 0-7 | Car driver [2013]=4
+      1-4 : 0-7 | Car driver [2015]=3
+      1-4 : 0-7 | Car driver [2016]=4
+      1-4 : 0-7 | Car driver [2017]=3
+      1-4 : 0-7 | Car driver [2018]=3
+      5-9 : 0-7 | Car driver [2014]=5
+      5-9 : 0-7 | Car driver [2019]=5
+      5-9 : 0-7 | Car driver [2020]=6
+      5-9 : 0-7 | Car driver [2021]=9
+
+--- ch4_monthly.csv   rows=169  count cols=2011..2021
+    derived cols (rates/shares/%): ['base_min', 'base_mean', 'base_max', 'pct_2020_vs_2019', 'trend_2020']
+    count cells=1859  min=0.0  zeros=7  cells 1-4=167  cells 5-9=96
+      1-4 : 167 cells, by road_user: {'Heavy transport passenger': 72, 'Heavy transport unknown position': 95}
+            first 3: ['April | Heavy transport passenger [2013]=2', 'April | Heavy transport passenger [2017]=4', 'April | Heavy transport passenger [2018]=4']
+      5-9 : 96 cells, by road_user: {'Bus occupant': 7, 'Heavy transport passenger': 57, 'Heavy transport unknown position': 32}
+            first 3: ['April | Bus occupant [2020]=8', 'April | Bus occupant [2021]=9', 'February | Bus occupant [2021]=6']
+
+--- ch4_state_cyclists.csv   rows=16  count cols=['2019', '2020']
+    derived cols (rates/shares/%): ['pct_change']
+    count cells=32  min=41.0  zeros=0  cells 1-4=0  cells 5-9=0
+
+--- ch5_first_nations_profile.csv   rows=22  count cols=['hosp', 'bed_days']
+    derived cols (rates/shares/%): ['avg_stay']
+    count cells=44  min=32.0  zeros=0  cells 1-4=0  cells 5-9=0
+
+--- ch5_first_nations_trend.csv   rows=22  count cols=['hosp', 'bed_days']
+    derived cols (rates/shares/%): ['hosp_per_100k']
+    count cells=44  min=1167.0  zeros=0  cells 1-4=0  cells 5-9=0
+
+--- severity.csv   rows=280  count cols=['cases_1119', 'died_1119', 'hosp_1621', 'beds_1621']
+    derived cols (rates/shares/%): ['died_per_1000', 'ci_low', 'ci_high', 'avg_stay']
+    count cells=1120  min=0.0  zeros=97  cells 1-4=121  cells 5-9=62
+      1-4 : 121 cells, by view: {'age': 32, 'counterparty': 78, 'remoteness': 11}
+            first 3: ['All road users | Missing | age [cases_1119]=1', 'Bus occupant | 17-25 | age [died_1119]=1', 'Bus occupant | 40-64 | age [died_1119]=4']
+      5-9 : 62 cells, by view: {'age': 12, 'counterparty': 36, 'remoteness': 14}
+            first 3: ['Car unknown position | 17-25 | age [died_1119]=8', 'Car unknown position | 40-64 | age [died_1119]=5', 'Car unknown position | 75+ | age [died_1119]=7']
+
+--- research/c2_shift_road_user.csv   rows=12  count cols=['n_2011', 'n_2021', 'change']
+    derived cols (rates/shares/%): ['share_of_rise_pct', 'pct_change']
+    count cells=36  min=-420.0  zeros=0  cells 1-4=8  cells 5-9=0
+      1-4 : Heavy transport passenger [change]=4
+      1-4 : Other or unknown [change]=-9
+      1-4 : Heavy transport unknown position [change]=-19
+      1-4 : Bus occupant [change]=-45
+      1-4 : Heavy transport driver [change]=-72
+      1-4 : Car unknown position [change]=-172
+      1-4 : Car passenger [change]=-358
+      1-4 : Pedestrian [change]=-420
+
+--- research/c3_state_rates.csv   rows=99  count cols=['admissions']
+    derived cols (rates/shares/%): ['rate_per_100k']
+    count cells=99  min=456.0  zeros=0  cells 1-4=0  cells 5-9=0
+
+--- research/c12_cyclists_counterparty.csv   rows=12  count cols=['n_2019', 'n_2020', 'n_JanMar19']
+    derived cols (rates/shares/%): ['pct_vs_2019', 'pct_vs_2015_19', 'share_of_total_rise_pct']
+    count cells=22  min=33.0  zeros=0  cells 1-4=0  cells 5-9=0
+
+--- research/sol_burden_summary.csv   rows=21  count cols=['adm_2021']
+    derived cols (rates/shares/%): ['deaths_per_year', 'deaths_per_1000']
+    count cells=21  min=86.0  zeros=0  cells 1-4=0  cells 5-9=0
+
+--- research/c11_did_cause.csv   rows=6  count cols=Mar_2019..Jun_2020
+    derived cols (rates/shares/%): ['Apr_pct_of_traffic_fall']
+    count cells=48  min=85.0  zeros=0  cells 1-4=0  cells 5-9=0
+
+Research CSVs with only rates / percentages / modelled scenario values (no observed cell counts to test): 11 files
+   research/c11_did_road_user.csv, research/c2_decomposition.csv, research/c5x_asr.csv, research/c5x_bound_perperson.csv, research/c5x_bound_remoteness.csv, research/c5x_bound_steps.csv, research/sol_indicators.csv, research/sol_scenarios.csv, research/sol_union.csv, research/t2_scenarios_costs_averted.csv, research/T4_projection_out.csv
+
+TOTAL over 12 CSVs tested: 3754 count cells, 302 cells with value 1-4, 162 cells with value 5-9
+
+--- Derived values that rest on a small count (the rate leaks the count) ---
+ch2_age_roaduser.csv: 1 of 35 cells flagged low_count (avg < 30 a year)
+    0-7 / Car driver  avg_2011_13=2 avg_2019_21=6.7  pct_change_3yr=233.3  rate_change_3yr=214.8  years=0,2,4,5,3,4,3,3,5,6,9
+severity.csv: 280 rows; publish_rate FALSE in 178 rows; publish_stay FALSE in 98 rows
+   of the 178 rows the charts refuse to draw as a rate, 176 still carry died_per_1000 / ci values in the downloadable CSV
+      All road users / Missing: cases_1119=1 died_1119=0 died_per_1000=0 ci=[0,793.5]
+      Bus occupant / 0-7: cases_1119=38 died_1119=0 died_per_1000=0 ci=[0,91.8]
+      Bus occupant / 17-25: cases_1119=188 died_1119=1 died_per_1000=5.3 ci=[0.9,29.5]
+      Bus occupant / 26-39: cases_1119=264 died_1119=0 died_per_1000=0 ci=[0,14.3]
+      Bus occupant / 40-64: cases_1119=670 died_1119=4 died_per_1000=6 ci=[2.3,15.2]
+      Bus occupant / 65-74: cases_1119=349 died_1119=3 died_per_1000=8.6 ci=[2.9,25]
+      Bus occupant / 8-16: cases_1119=98 died_1119=0 died_per_1000=0 ci=[0,37.7]
+      Car driver / 0-7: cases_1119=29 died_1119=0 died_per_1000=0 ci=[0,117]
+      Car driver / 8-16: cases_1119=528 died_1119=3 died_per_1000=5.7 ci=[1.9,16.6]
+      Car unknown position / 0-7: cases_1119=132 died_1119=2 died_per_1000=15.2 ci=[4.2,53.6]
+      Car unknown position / 17-25: cases_1119=1779 died_1119=8 died_per_1000=4.5 ci=[2.3,8.8]
+      Car unknown position / 40-64: cases_1119=2215 died_1119=5 died_per_1000=2.3 ci=[1,5.3]
+      ... 164 more
+   severity.csv rows with 1-9 deaths in hospital over 2011-19: 98  (min died_1119 = 0.0)
+      Bus occupant / 17-25: died_1119=1 cases_1119=188 died_per_1000=5.3 publish_rate=FALSE
+      Bus occupant / 40-64: died_1119=4 cases_1119=670 died_per_1000=6 publish_rate=FALSE
+      Bus occupant / 65-74: died_1119=3 cases_1119=349 died_per_1000=8.6 publish_rate=FALSE
+      Car driver / 8-16: died_1119=3 cases_1119=528 died_per_1000=5.7 publish_rate=FALSE
+      Car unknown position / 0-7: died_1119=2 cases_1119=132 died_per_1000=15.2 publish_rate=FALSE
+      Car unknown position / 17-25: died_1119=8 cases_1119=1779 died_per_1000=4.5 publish_rate=FALSE
+      Car unknown position / 40-64: died_1119=5 cases_1119=2215 died_per_1000=2.3 publish_rate=FALSE
+      Car unknown position / 65-74: died_1119=3 cases_1119=529 died_per_1000=5.7 publish_rate=FALSE
+      Car unknown position / 75+: died_1119=7 cases_1119=586 died_per_1000=11.9 publish_rate=FALSE
+      Car unknown position / 8-16: died_1119=4 cases_1119=267 died_per_1000=15 publish_rate=FALSE
+      Heavy transport driver / 17-25: died_1119=2 cases_1119=304 died_per_1000=6.6 publish_rate=FALSE
+      Heavy transport driver / 26-39: died_1119=3 cases_1119=978 died_per_1000=3.1 publish_rate=FALSE
+      Heavy transport driver / 75+: died_1119=1 cases_1119=28 died_per_1000=35.7 publish_rate=FALSE
+      Heavy transport passenger / 65-74: died_1119=1 cases_1119=32 died_per_1000=31.3 publish_rate=FALSE
+      Heavy transport passenger / All ages: died_1119=1 cases_1119=450 died_per_1000=2.2 publish_rate=FALSE
+
+====================================================================================================
+CHECK 1B. BITRE national raw sheet (Datas/hospitalisation_injury_publication_sep2023.xlsx, sheet 'raw')
+====================================================================================================
+rows=117919  columns=['Calendar year', 'Month', 'ABS remoteness area', 'Cause of injury', 'Age group', 'Sex', 'Road user', 'Counterparty', 'Count of cases', 'Bed days', 'Died_cases', 'Died_bed_days', 'Hospitalisations']
+cells equal to 'n.p.' anywhere in the sheet: 0   (BITRE applies NO suppression in the national file)
+Traffic rows=86140; of these Count of cases blank=4578 (all have Hospitalisations=0: structural zeros)
+Count of cases (traffic, non-blank): n=81562 min=1 median=2 max=121
+   cells with count = 1  :  35507  (43.5% of non-blank cells)
+   cells with count 2-4  :  24883  (30.5% of non-blank cells)
+   cells with count 5-9  :  10298  (12.6% of non-blank cells)
+   cells with count >=10 :  10874  (13.3% of non-blank cells)
+   => cells 1-4 in raw national traffic data: 60390
+   cells where the single case died in hospital (Count=1, Died_cases=1): 316  (Hospitalisations=0 in these rows)
+
+Quasi-identifier tuple (year x month x remoteness x age x sex x road user), counterparty summed out:
+   non-empty tuples=35260;  tuples with total 1: 10069;  2-4: 10394;  5-9: 5568
+   Remote-residence cells with count 1 (any age/sex/road user/counterparty): 5325
+   Example BITRE-published cells (count=1, Remote, age 75+) -- these are in BITRE's release, NOT on our site:
+ Calendar year Month ABS remoteness area Age group  Sex            Road user               Counterparty  Count of cases  Died_cases
+          2011 April              Remote       75+ Male           Car driver  Car, pick-up truck or van             1.0         NaN
+          2011 April              Remote       75+ Male           Car driver Fixed or stationary object             1.0         NaN
+          2011 April              Remote       75+ Male Car unknown position  Car, pick-up truck or van             1.0         NaN
+
+Re-derivation test: every site cell is a SUM of raw cells (never finer):
+   ch2_age_roaduser.csv: 385 cells match raw 'Hospitalisations' summed over month, remoteness, sex, counterparty; 0 mismatches
+   ch4_monthly.csv (All road users, 12 months): 132 cells match raw summed over remoteness, age, sex, road user, counterparty; 0 mismatches
+   ch4_monthly.csv also holds rows with month = ['Year'] (annual totals): 13 rows
+   smallest ch4_monthly cell: (0.0, 'August', 'Heavy transport unknown position', '2013')
+   Site grain: year x road user x age band (ch2); month x road user (ch4); no remoteness x sex x counterparty x month x age in any CSV.
+
+====================================================================================================
+CHECK 1C. BITRE state/territory and First Nations files: smallest published cells and 'n.p.' suppression
+====================================================================================================
+
+### state-and-territory-hospitalisation-injury-publication-2023.xlsx  (sheet raw)
+  block 'Hospitalisations from road crashes and bed days by state and territory'
+     numeric cells=176  min=213  cells 1-4=0  5-9=0  'n.p.'=0
+  block 'Hospitalisations from road crashes and bed days by state and territory and road user'
+     numeric cells=1186  min=5  cells 1-4=0  5-9=94  'n.p.'=185
+        small cell: 2011 | Jan-Jun | Traffic | Heavy transport driver, passenger or unknown position = 9
+        small cell: 2011 | Jul-Dec | Traffic | Bus occupant = 9
+        small cell: 2011 | Jul-Dec | Traffic | Pedestrian = 9
+        small cell: 2011 | Jul-Dec | Traffic | Pick-up truck or van occupant = 7
+        small cell: 2011 | Jul-Dec | Traffic | Other or unknown = 8
+        small cell: 2012 | Jan-Jun | Traffic | Other or unknown = 5
+        ... 88 more small cells
+  block 'Hospitalisations from road crashes and bed days by state and territory and sex'
+     numeric cells=352  min=56  cells 1-4=0  5-9=0  'n.p.'=0
+  block 'Hospitalisations from road crashes and bed days by state and territory and age group'
+     numeric cells=1152  min=5  cells 1-4=0  5-9=35  'n.p.'=80
+        small cell: 2011 | Jan-Jun | Traffic | 65-74 = 8
+        small cell: 2011 | Jul-Dec | Traffic | 0-7 = 6
+        small cell: 2011 | Jul-Dec | Traffic | 0-7 = 5
+        small cell: 2011 | Jul-Dec | Traffic | 0-7 = 7
+        small cell: 2012 | Jan-Jun | Traffic | 0-7 = 8
+        small cell: 2012 | Jul-Dec | Traffic | 65-74 = 7
+        ... 29 more small cells
+  block 'Hospitalisations from road crashes and bed days by state and territory and counterparty'
+     numeric cells=704  min=22  cells 1-4=0  5-9=0  'n.p.'=0
+  TOTAL 'n.p.' cells in raw sheet: 265
+
+### First-Nations-hospitalised-injuries-2023.xlsx  (sheet raw)
+  block 'First Nations hospitalised injuries from road crashes'
+     numeric cells=260  min=9  cells 1-4=0  5-9=2  'n.p.'=4
+        small cell: 2012 | Jan-Jun | Traffic | First Nations people | 65+ = 9
+        small cell: 2013 | Jan-Jun | Traffic | First Nations people | 65+ = 9
+  block 'First Nations hospitalised injuries from road crashes by road user'
+     numeric cells=289  min=5  cells 1-4=0  5-9=30  'n.p.'=62
+        small cell: 2012 | Jan-Jun | Traffic | First Nations people | Other or unknown = 8
+        small cell: 2012 | Jul-Dec | Traffic | First Nations people | Heavy transport driver, passenger or unknown position = 5
+        small cell: 2012 | Jul-Dec | Traffic | First Nations people | Pick-up truck or van occupant = 9
+        small cell: 2012 | Jul-Dec | Traffic | First Nations people | Bus occupant = 5
+        small cell: 2013 | Jan-Jun | Traffic | First Nations people | Pick-up truck or van occupant = 6
+        small cell: 2014 | Jan-Jun | Traffic | First Nations people | Heavy transport driver, passenger or unknown position = 8
+        ... 24 more small cells
+  block 'First Nations hospitalised injuries from road crashes by age'
+     numeric cells=260  min=9  cells 1-4=0  5-9=2  'n.p.'=4
+        small cell: 2012 | Jan-Jun | Traffic | First Nations people | 65+ = 9
+        small cell: 2013 | Jan-Jun | Traffic | First Nations people | 65+ = 9
+  block 'First Nations hospitalised injuries from road crashes by remoteness'
+     numeric cells=132  min=156  cells 1-4=0  5-9=0  'n.p.'=0
+  block 'First Nations hospitalised injuries from road crashes by counterparty'
+     numeric cells=176  min=83  cells 1-4=0  5-9=0  'n.p.'=0
+  TOTAL 'n.p.' cells in raw sheet: 70
+
+### First Nations file, summary tables T1-T5: 'n.p.' cells
+  T1: n.p. cells=0
+  T2: n.p. cells=46
+  T3: n.p. cells=4
+  T4: n.p. cells=0
+  T5: n.p. cells=0
+### State file, summary tables T1-T5: 'n.p.' cells
+  T1: n.p. cells=0
+  T2: n.p. cells=98
+  T3: n.p. cells=0
+  T4: n.p. cells=58
+  T5: n.p. cells=0
+
+First Nations summary tables T2-T5: smallest published annual cells: [(10, 'T2', 2020), (10, 'T2', 2020), (11, 'T2', 2019), (14, 'T2', 2016), (15, 'T2', 2014), (15, 'T2', 2015)]
+  site ch5_first_nations_profile.csv pools 2016-21, so its smallest cell is larger than BITRE's own half-year cells:
+  site smallest pooled cells: [(32.0, 'First Nations people', 'Bus occupant'), (70.0, 'First Nations people', 'Pick-up truck or van occupant'), (78.0, 'First Nations people', 'Heavy transport driver, passenger or unknown position'), (204.0, 'First Nations people', 'Other or unknown'), (502.0, 'Non-Indigenous', 'Bus occupant')]
+  rows with np_cells>0 (suppressed half-years inside the pooled figure):
+     First Nations people / Bus occupant  hosp=32  np_cells=7
+     First Nations people / Heavy transport driver, passenger or unknown position  hosp=78  np_cells=2
+     First Nations people / Other or unknown  hosp=204  np_cells=1
+     First Nations people / Pick-up truck or van occupant  hosp=70  np_cells=4
+     Non-Indigenous / Bus occupant  hosp=502  np_cells=7
+     Non-Indigenous / Heavy transport driver, passenger or unknown position  hosp=2415  np_cells=2
+     Non-Indigenous / Other or unknown  hosp=3019  np_cells=1
+     Non-Indigenous / Pick-up truck or van occupant  hosp=1097  np_cells=4
+
+====================================================================================================
+CHECK 1D. Data dictionary PDF: statements on confidentiality, suppression, de-identification, release rules
+====================================================================================================
+pages: 6
+  p.1: National hospital separations data were sourced from the Australian Institute of Health and Welfare (AIHW)
+  p.1: International Statistical Classification of Diseases and Related Health Problems, Tenth Revision, Australian
+  p.1: Health Problems, Tenth Revision, Australian Modification (ICD-10-AM) classification system.
+  p.4: Data is subject to revision.
+  p.4: Refer also www.infrastructure.gov.au/disclaimers
+  -> No line on confidentiality, suppression, n.p., rounding or de-identification. 'n.p.' is not defined in the dictionary.
+
+====================================================================================================
+CHECK 2. Reader privacy: what in website/** contacts a third party or stores data
+====================================================================================================
+files scanned (vendor/d3.min.js excluded from line listing, scanned separately below): 30
+
+[external URL (http/https)]  20 hit(s)
+   website/causes.html:9  <link rel="preconnect" href="https://fonts.googleapis.com">
+   website/causes.html:10  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   website/causes.html:11  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Public+Sans:wght@400;500;600;7
+   website/causes.html:12  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='
+   website/css/nav.css:431  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 12'%3E%3Cpath d='M1.5 1.5 6 6l-4.5 4.5' fill='none' str
+   website/css/nav.css:432  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 12'%3E%3Cpath d='M1.5 1.5 6 6l-4.5 4.5' fill='none' stroke='bla
+   website/index.html:9  <link rel="preconnect" href="https://fonts.googleapis.com">
+   website/index.html:10  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   website/index.html:11  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Public+Sans:wght@400;500;600;7
+   website/index.html:12  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='
+   website/js/charts/ch1.js:10  var NS = 'http://www.w3.org/2000/svg';
+   website/js/shell.js:172  var svgNS = 'http://www.w3.org/2000/svg';
+   website/preview.html:9  <link rel="preconnect" href="https://fonts.googleapis.com">
+   website/preview.html:10  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   website/preview.html:11  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel
+   website/preview.html:12  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='
+   website/solutions.html:9  <link rel="preconnect" href="https://fonts.googleapis.com">
+   website/solutions.html:10  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   website/solutions.html:11  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Public+Sans:wght@400;500;600;7
+   website/solutions.html:12  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='2' fill='
+
+[protocol-relative URL (//host)]  0 hit(s)
+
+[Google Fonts / gstatic]  12 hit(s)
+   website/causes.html:9  <link rel="preconnect" href="https://fonts.googleapis.com">
+   website/causes.html:10  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   website/causes.html:11  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Public+Sans:wght@400;500;600;7
+   website/index.html:9  <link rel="preconnect" href="https://fonts.googleapis.com">
+   website/index.html:10  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   website/index.html:11  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Public+Sans:wght@400;500;600;7
+   website/preview.html:9  <link rel="preconnect" href="https://fonts.googleapis.com">
+   website/preview.html:10  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   website/preview.html:11  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600;700&display=swap" rel
+   website/solutions.html:9  <link rel="preconnect" href="https://fonts.googleapis.com">
+   website/solutions.html:10  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   website/solutions.html:11  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Public+Sans:wght@400;500;600;7
+
+[analytics / tracking]  0 hit(s)
+
+[cookie]  0 hit(s)
+
+[localStorage / sessionStorage / IndexedDB]  5 hit(s)
+   website/js/shell.js:52  /* 3. Pill light/dark theme switch with localStorage persistence and system fallback. */
+   website/js/shell.js:62  var v = localStorage.getItem(KEY);
+   website/js/shell.js:82  try { localStorage.setItem(KEY, next); } catch (e) {}
+   website/preview.html:132  var v = localStorage.getItem(KEY);
+   website/preview.html:151  try { localStorage.setItem(KEY, next); } catch (e) {}
+
+[form / input / textarea / select that could send data]  4 hit(s)
+   website/js/charts/ch3.js:205  g2.innerHTML = '<label class="ctl-label" for="ch3-ru">Compare by age</label><select id="ch3-ru">' +
+   website/js/pages/causes.js:288  fld.innerHTML = '<label class="ctl-label" for="c2s-sel">Highlight state</label><select id="c2s-sel">' +
+   website/js/pages/solutions.js:478  fActor.innerHTML = '<label class="ctl-label" for="s2-actor">Who acts</label><select id="s2-actor">' +
+   website/js/pages/solutions.js:483  fChap.innerHTML = '<label class="ctl-label" for="s2-chap">Chapter</label><select id="s2-chap">' +
+
+[fetch / XHR / WebSocket / EventSource]  3 hit(s)
+   website/js/common.js:71  return fetch(base + name + '.csv')
+   website/js/pages/causes.js:22  return fetch('data/research/' + name + '.csv')
+   website/js/pages/solutions.js:23  return fetch('data/research/' + name + '.csv')
+
+[iframe / embed / object]  0 hit(s)
+
+[mailto / tel]  0 hit(s)
+
+[CSS @import / remote url()]  0 hit(s)
+
+fetch() targets (must all be same-origin relative paths):
+   (none listed above = every fetch() uses a relative path: website/js/common.js:71, js/pages/causes.js:22, js/pages/solutions.js:23)
+
+vendor/d3.min.js: 6 distinct URLs in source: ['http://www.w3.org/1999/xhtml', 'http://www.w3.org/1999/xlink', 'http://www.w3.org/2000/svg', 'http://www.w3.org/2000/xmlns/', 'http://www.w3.org/XML/1998/namespace', 'https://d3js.org']
+   (these are namespace/licence strings, e.g. http://www.w3.org/2000/svg; D3 makes no network call itself)
+
+Outbound <a href> links to other sites in HTML:
+   count = 0
+
+Pages that request Google Fonts at load:
+   causes-solutions.html        no
+   causes.html                  YES
+   index.html                   YES
+   preview.html                 YES
+   solutions.html               YES
+
+====================================================================================================
+CHECK 3. Photos: credits file vs on-site attribution vs file metadata
+====================================================================================================
+photos listed in CREDITS.md: 7
+  hero-street.jpg        licence=CC BY-SA 2.0   attribution required     used in=['index.html']  credit text on site=NO
+  ch1-hospital.jpg       licence=CC BY 2.0      attribution required     used in=['index.html']  credit text on site=NO
+  ch2-cyclist.jpg        licence=CC BY 2.5      attribution required     used in=['index.html']  credit text on site=NO
+  ch3-pedestrian.jpg     licence=CC BY-SA 4.0   attribution required     used in=['index.html']  credit text on site=NO
+  ch4-lockdown.jpg       licence=CC BY-SA 2.0   attribution required     used in=['index.html']  credit text on site=NO
+  ch5-outback.jpg        licence=Public domain  no attribution required  used in=['index.html']  credit text on site=NO
+  solutions-street.jpg   licence=CC BY 4.0      attribution required     used in=['solutions.html']  credit text on site=NO
+
+photos needing attribution under licence: 6 of 7.  Site HTML mentions Wikimedia / CC BY / credit: NO (grep of website/*.html finds none; <figcaption> text is editorial, not credit)
+CREDITS.md linked from any HTML page: NO
+
+EXIF / embedded metadata (privacy: GPS, camera owner, author):
+  ch1-hospital.jpg       1280x854  EXIF tags=0  GPS block=no  fields=-  sha256=556c26bb1640
+  ch2-cyclist.jpg        1280x853  EXIF tags=0  GPS block=no  fields=-  sha256=7f378a0974eb
+  ch3-pedestrian.jpg     1280x871  EXIF tags=0  GPS block=no  fields=-  sha256=f17d873c097b
+  ch4-lockdown.jpg       1280x960  EXIF tags=0  GPS block=no  fields=-  sha256=8950f67b71f6
+  ch5-outback.jpg        1280x960  EXIF tags=0  GPS block=no  fields=-  sha256=859cecebdf11
+  hero-street.jpg        1280x853  EXIF tags=3  GPS block=no  fields={'Artist': 'Philip Mallis', 'Copyright': 'All rights reserved'}  sha256=9f7489c170e9
+  solutions-street.jpg   1280x853  EXIF tags=2  GPS block=no  fields={'Artist': 'Luke Stewart'}  sha256=adf5e1acba5c
+
+Illustrations referenced by the live pages (index/causes/solutions):
+  'img/illustrations/' occurrences in live pages: 0 (only preview.html uses them: True)
+  unDraw licence: no attribution required (website/img/illustrations/CREDITS.md line 11-12).
+
+DONE

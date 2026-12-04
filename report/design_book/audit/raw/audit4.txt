@@ -1,0 +1,3 @@
+index {"roleImgWrappers":1,"withLabel":1,"focusableInside":[0],"charLen":[173],"panelsNoRoleImg":9,"figcaps":0,"panels":10,"srOnlyTextEq":28,"dataTable":0,"chartLabelsBySvg":8}
+causes {"roleImgWrappers":0,"withLabel":0,"focusableInside":[],"charLen":[],"panelsNoRoleImg":8,"figcaps":0,"panels":8,"srOnlyTextEq":27,"dataTable":0,"chartLabelsBySvg":8}
+solutions {"roleImgWrappers":1,"withLabel":1,"focusableInside":[0],"charLen":[238],"panelsNoRoleImg":3,"figcaps":0,"panels":6,"srOnlyTextEq":27,"dataTable":0,"chartLabelsBySvg":3}

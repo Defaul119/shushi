@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="1500" viewBox="0 0 1260 1500" font-family="-apple-system,'Helvetica Neue',Helvetica,Arial,sans-serif" role="img" aria-label="Storyboard v3: six frames of Sam using the site on a phone"><title>Storyboard v3: six frames of Sam using the site on a phone</title><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M1,1 L7,4 L1,7" fill="none" stroke="#55544f" stroke-width="1.3"/></marker></defs><rect width="1260" height="1500" fill="#fff"/><text x="40.0" y="38.0" font-size="20" fill="#222" font-weight="800" text-anchor="start">Storyboard v3: how Sam moves through the site on a phone</text>
+<text x="40.0" y="58.0" font-size="11.5" fill="#6b7280" font-weight="400" text-anchor="start">Sam, 52, outer Brisbane, reads on a phone and wants to know whether the roads really got safer. Grey = structure, blue = controls,</text>
+<text x="40.0" y="73.5" font-size="11.5" fill="#6b7280" font-weight="400" text-anchor="start">orange = Sam's touch and the system's response. Chart shapes are illustrative.</text>
+<circle cx="51.0" cy="106.0" r="11" fill="#d9730d" stroke="#fff" stroke-width="1.5"/>
+<text x="51.0" y="110.5" font-size="12" fill="#fff" font-weight="800" text-anchor="middle">1</text>
+<text x="70.0" y="110.0" font-size="13" fill="#222" font-weight="800" text-anchor="start">Lands on the hero</text>
+<rect x="40.0" y="120.0" width="270.0" height="440.0" rx="16" fill="#faf9f6" stroke="#9a9892" stroke-width="1.5"/>
+<clipPath id="c1"><rect x="40" y="120" width="270" height="440" rx="16"/></clipPath>
+<g clip-path="url(#c1)">
+<rect x="40.0" y="120.0" width="270.0" height="34.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="50.0" y="141.0" font-size="11" fill="#222" font-weight="800" text-anchor="start">Beyond the Road Toll</text>
+<rect x="252.0" y="127.0" width="48.0" height="20.0" rx="4" fill="#fff" stroke="#0a64d6" stroke-width="1.4"/>
+<text x="276.0" y="140.2" font-size="9" fill="#0a64d6" font-weight="600" text-anchor="middle">Menu</text>
+<rect x="40.0" y="154.0" width="270.0" height="28.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="50.0" y="172.0" font-size="9" fill="#0a64d6" font-weight="500" text-anchor="start">01 Paradox</text>
+<text x="118.0" y="172.0" font-size="9" fill="#0a64d6" font-weight="500" text-anchor="start">02 Over-65s</text>
+<text x="191.6" y="172.0" font-size="9" fill="#0a64d6" font-weight="500" text-anchor="start">03 Severity</text>
+<text x="265.2" y="172.0" font-size="9" fill="#0a64d6" font-weight="500" text-anchor="start">04 Lock…</text>
+<text x="52.0" y="200.0" font-size="7.5" fill="#6b7280" font-weight="700" text-anchor="start" letter-spacing="0.8">ROAD SAFETY · AUSTRALIA</text>
+<text x="52.0" y="230.0" font-size="22" fill="#222" font-weight="800" text-anchor="start">Beyond the Road Toll</text>
+<rect x="52.0" y="246.0" width="246.0" height="5.0" rx="3" fill="#cfcdc7"/>
+<rect x="52.0" y="258.0" width="246.0" height="5.0" rx="3" fill="#cfcdc7"/>
+<rect x="52.0" y="270.0" width="246.0" height="5.0" rx="3" fill="#cfcdc7"/>
+<rect x="52.0" y="282.0" width="123.0" height="5.0" rx="3" fill="#cfcdc7"/>
+<rect x="52.0" y="312.0" width="246.0" height="92.0" rx="2" fill="#e2e0da" stroke="#b5b3ac" stroke-width="1"/>
+<line x1="52.0" y1="312.0" x2="298.0" y2="404.0" stroke="#b5b3ac" stroke-width="1"/>
+<line x1="52.0" y1="404.0" x2="298.0" y2="312.0" stroke="#b5b3ac" stroke-width="1"/>
+<rect x="123.0" y="348.0" width="104.0" height="20.0" rx="3" fill="#fff" stroke="#b5b3ac" stroke-width="1"/>
+<text x="175.0" y="362.0" font-size="10" fill="#6b7280" font-weight="600" text-anchor="middle">photo</text>
+<line x1="52.0" y1="422.0" x2="298.0" y2="422.0" stroke="#9a9892" stroke-width="2"/>
+<text x="58.0" y="448.0" font-size="20" fill="#222" font-weight="800" text-anchor="start">1,130</text>
+<text x="150.0" y="446.0" font-size="9.5" fill="#6b7280" font-weight="400" text-anchor="start">road deaths, 2021</text>
+<line x1="52.0" y1="460.0" x2="298.0" y2="460.0" stroke="#cfcdc7" stroke-width="1"/>
+<text x="58.0" y="486.0" font-size="20" fill="#d9730d" font-weight="800" text-anchor="start">39,505</text>
+<text x="150.0" y="484.0" font-size="9.5" fill="#6b7280" font-weight="400" text-anchor="start">admitted after crashes</text>
+<line x1="52.0" y1="498.0" x2="298.0" y2="498.0" stroke="#cfcdc7" stroke-width="1"/>
+<text x="58.0" y="524.0" font-size="20" fill="#d9730d" font-weight="800" text-anchor="start">35×</text>
+<text x="150.0" y="522.0" font-size="9.5" fill="#6b7280" font-weight="400" text-anchor="start">admissions per death</text>
+<line x1="52.0" y1="536.0" x2="298.0" y2="536.0" stroke="#cfcdc7" stroke-width="1"/>
+<circle cx="280" cy="320" r="15" fill="#d9730d" opacity="0.28"/><circle cx="280" cy="320" r="6" fill="#d9730d"/>
+<path d="M280,360 l0,-20" fill="none" stroke="#d9730d" stroke-width="2" marker-end="url(#ar)"/>
+</g>
+<text x="40.0" y="586.0" font-size="9" fill="#d9730d" font-weight="800" text-anchor="start" letter-spacing="0.8">USER ACTION</text>
+<text x="40.0" y="600.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Opens the link and scrolls past the hero.</text>
+<text x="40.0" y="622.0" font-size="9" fill="#0a64d6" font-weight="800" text-anchor="start" letter-spacing="0.8">SYSTEM RESPONSE</text>
+<text x="40.0" y="636.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Headline, standfirst and photo, then a three-figure rail:</text>
+<text x="40.0" y="650.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">1,130 road deaths, 39,505 admissions, 35 admissions per</text>
+<text x="40.0" y="664.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">death (2021).</text>
+<text x="40.0" y="686.0" font-size="9" fill="#222" font-weight="800" text-anchor="start" letter-spacing="0.8">SAM LEARNS</text>
+<text x="40.0" y="700.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Deaths fell but hospital admissions did not. For every road</text>
+<text x="40.0" y="714.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">death, 35 people are admitted.</text>
+<circle cx="461.0" cy="106.0" r="11" fill="#d9730d" stroke="#fff" stroke-width="1.5"/>
+<text x="461.0" y="110.5" font-size="12" fill="#fff" font-weight="800" text-anchor="middle">2</text>
+<text x="480.0" y="110.0" font-size="13" fill="#222" font-weight="800" text-anchor="start">Uses the tracker</text>
+<rect x="450.0" y="120.0" width="270.0" height="440.0" rx="16" fill="#faf9f6" stroke="#9a9892" stroke-width="1.5"/>
+<clipPath id="c2"><rect x="450" y="120" width="270" height="440" rx="16"/></clipPath>
+<g clip-path="url(#c2)">
+<rect x="450.0" y="120.0" width="270.0" height="34.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="460.0" y="141.0" font-size="11" fill="#222" font-weight="800" text-anchor="start">Beyond the Road Toll</text>
+<rect x="662.0" y="127.0" width="48.0" height="20.0" rx="4" fill="#fff" stroke="#0a64d6" stroke-width="1.4"/>
+<text x="686.0" y="140.2" font-size="9" fill="#0a64d6" font-weight="600" text-anchor="middle">Menu</text>
+<rect x="450.0" y="154.0" width="270.0" height="28.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="460.0" y="172.0" font-size="9" fill="#0a64d6" font-weight="500" text-anchor="start">01 Paradox</text>
+<text x="528.0" y="172.0" font-size="9" fill="#0a64d6" font-weight="500" text-anchor="start">02 Over-65s</text>
+<rect x="597.6" y="158.0" width="71.6" height="20.0" rx="10" fill="#e6f0fb" stroke="#0a64d6" stroke-width="1.2"/>
+<text x="601.6" y="172.0" font-size="9" fill="#0a64d6" font-weight="700" text-anchor="start">03 Severity</text>
+<text x="675.2" y="172.0" font-size="9" fill="#0a64d6" font-weight="500" text-anchor="start">04 Lock…</text>
+<text x="462.0" y="206.0" font-size="7.5" fill="#6b7280" font-weight="700" text-anchor="start" letter-spacing="0.8">FOLLOW THE 5-PART INVESTIGATION</text>
+<rect x="462.0" y="216.0" width="118.0" height="38.0" rx="4" fill="#fff" stroke="#0a64d6" stroke-width="1"/>
+<rect x="470.0" y="238.0" width="40.0" height="4.0" rx="2" fill="#cfcdc7"/>
+<rect x="590.0" y="216.0" width="118.0" height="38.0" rx="4" fill="#fff" stroke="#0a64d6" stroke-width="1"/>
+<rect x="598.0" y="238.0" width="40.0" height="4.0" rx="2" fill="#cfcdc7"/>
+<rect x="462.0" y="262.0" width="118.0" height="38.0" rx="4" fill="#fff" stroke="#0a64d6" stroke-width="1"/>
+<rect x="470.0" y="284.0" width="40.0" height="4.0" rx="2" fill="#cfcdc7"/>
+<rect x="590.0" y="262.0" width="118.0" height="38.0" rx="4" fill="#fff" stroke="#0a64d6" stroke-width="1"/>
+<rect x="598.0" y="284.0" width="40.0" height="4.0" rx="2" fill="#cfcdc7"/>
+<text x="462.0" y="330.0" font-size="8" fill="#6b7280" font-weight="800" text-anchor="start" letter-spacing="0.8">PART 03 · VOLUME VS SEVERITY</text>
+<text x="462.0" y="352.0" font-size="15" fill="#222" font-weight="800" text-anchor="start">Pedestrians are 1 in 14 of</text>
+<text x="462.0" y="372.0" font-size="15" fill="#222" font-weight="800" text-anchor="start">the injured, but 1 in 4 of</text>
+<text x="462.0" y="392.0" font-size="15" fill="#222" font-weight="800" text-anchor="start">those who die in hospital</text>
+<rect x="462.0" y="422.0" width="246.0" height="5.0" rx="3" fill="#cfcdc7"/>
+<rect x="462.0" y="434.0" width="246.0" height="5.0" rx="3" fill="#cfcdc7"/>
+<rect x="462.0" y="446.0" width="147.6" height="5.0" rx="3" fill="#cfcdc7"/>
+<circle cx="635" cy="180" r="15" fill="#d9730d" opacity="0.28"/><circle cx="635" cy="180" r="6" fill="#d9730d"/>
+<path d="M690,250 L690,310" fill="none" stroke="#d9730d" stroke-width="2" marker-end="url(#ar)"/>
+<text x="650.0" y="244.0" font-size="9" fill="#d9730d" font-weight="700" text-anchor="start">scrolls to</text>
+</g>
+<text x="450.0" y="586.0" font-size="9" fill="#d9730d" font-weight="800" text-anchor="start" letter-spacing="0.8">USER ACTION</text>
+<text x="450.0" y="600.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Taps "03 Severity" in the section tracker (a swipe strip</text>
+<text x="450.0" y="614.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">under the masthead).</text>
+<text x="450.0" y="636.0" font-size="9" fill="#0a64d6" font-weight="800" text-anchor="start" letter-spacing="0.8">SYSTEM RESPONSE</text>
+<text x="450.0" y="650.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Page scrolls to Part 03; the tracker marks the current</text>
+<text x="450.0" y="664.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">chapter and the reading bar fills.</text>
+<text x="450.0" y="686.0" font-size="9" fill="#222" font-weight="800" text-anchor="start" letter-spacing="0.8">SAM LEARNS</text>
+<text x="450.0" y="700.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">She can jump to the story she cares about without scrolling</text>
+<text x="450.0" y="714.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">through the others.</text>
+<circle cx="871.0" cy="106.0" r="11" fill="#d9730d" stroke="#fff" stroke-width="1.5"/>
+<text x="871.0" y="110.5" font-size="12" fill="#fff" font-weight="800" text-anchor="middle">3</text>
+<text x="890.0" y="110.0" font-size="13" fill="#222" font-weight="800" text-anchor="start">Changes a board control</text>
+<rect x="860.0" y="120.0" width="270.0" height="440.0" rx="16" fill="#faf9f6" stroke="#9a9892" stroke-width="1.5"/>
+<clipPath id="c3"><rect x="860" y="120" width="270" height="440" rx="16"/></clipPath>
+<g clip-path="url(#c3)">
+<rect x="860.0" y="120.0" width="270.0" height="26.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="870.0" y="137.0" font-size="9.5" fill="#222" font-weight="800" text-anchor="start">Beyond the Road Toll</text>
+<rect x="860.0" y="146.0" width="270.0" height="22.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="870.0" y="161.0" font-size="8.5" fill="#0a64d6" font-weight="600" text-anchor="start">01   02   03 Severity   04   05   → Verdict</text>
+<rect x="866.0" y="174.0" width="258.0" height="86.0" rx="0" fill="#efede8" stroke="#cfcdc7" stroke-width="1"/>
+<text x="872.0" y="188.0" font-size="8" fill="#6b7280" font-weight="800" text-anchor="start" letter-spacing="1">EXPLORE</text>
+<text x="872.0" y="202.0" font-size="8.5" fill="#6b7280" font-weight="600" text-anchor="start">Measure harm by</text>
+<rect x="872.0" y="206.0" width="117.0" height="26.0" rx="4" fill="#fff" stroke="#0a64d6" stroke-width="1.4"/>
+<text x="930.5" y="222.2" font-size="9" fill="#0a64d6" font-weight="600" text-anchor="middle">Deaths in hospital</text>
+<rect x="989.0" y="206.0" width="117.0" height="26.0" rx="4" fill="#0a64d6" stroke="#0a64d6" stroke-width="1.4"/>
+<text x="1047.5" y="222.2" font-size="9" fill="#fff" font-weight="600" text-anchor="middle">Days in hospital</text>
+<rect x="872.0" y="238.0" width="246.0" height="16.0" rx="8" fill="#fff" stroke="#b5b3ac" stroke-width="1"/>
+<text x="995.0" y="249.0" font-size="8" fill="#222" font-weight="500" text-anchor="middle">Showing: days in hospital · Pedestrians</text>
+<circle cx="1100" cy="230" r="15" fill="#d9730d" opacity="0.28"/><circle cx="1100" cy="230" r="6" fill="#d9730d"/>
+<rect x="866.0" y="268.0" width="258.0" height="120.0" rx="5" fill="#fff" stroke="#d9730d" stroke-width="1.6"/>
+<rect x="872.0" y="276.0" width="14.0" height="14.0" rx="2" fill="#222"/>
+<text x="879.0" y="287.0" font-size="9" fill="#fff" font-weight="800" text-anchor="middle">A</text>
+<text x="892.0" y="287.0" font-size="8.5" fill="#222" font-weight="700" text-anchor="start">Pedestrians: 6.5% of admissions, 13.1% of bed days</text>
+<rect x="874.0" y="302.0" width="75.0" height="9.0" rx="0" fill="#cfcdc7"/>
+<rect x="874.0" y="313.0" width="70.0" height="9.0" rx="0" fill="#9a9892"/>
+<rect x="874.0" y="330.0" width="137.5" height="9.0" rx="0" fill="#cfcdc7"/>
+<rect x="874.0" y="341.0" width="175.0" height="9.0" rx="0" fill="#9a9892"/>
+<rect x="874.0" y="358.0" width="50.0" height="9.0" rx="0" fill="#cfcdc7"/>
+<rect x="874.0" y="369.0" width="130.0" height="9.0" rx="0" fill="#9a9892"/>
+<rect x="866.0" y="396.0" width="258.0" height="120.0" rx="5" fill="#fff" stroke="#d9730d" stroke-width="1.6"/>
+<rect x="872.0" y="404.0" width="14.0" height="14.0" rx="2" fill="#222"/>
+<text x="879.0" y="415.0" font-size="9" fill="#fff" font-weight="800" text-anchor="middle">B</text>
+<text x="892.0" y="415.0" font-size="8.5" fill="#222" font-weight="700" text-anchor="start">Average stay by age band (days)</text>
+<circle cx="900" cy="486.0" r="4.5" fill="#d9730d"/>
+<circle cx="904" cy="488.0" r="4.5" fill="#fff" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="926" cy="483.6" r="4.5" fill="#d9730d"/>
+<circle cx="930" cy="486.9" r="4.5" fill="#fff" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="952" cy="476.4" r="4.5" fill="#d9730d"/>
+<circle cx="956" cy="483.6" r="4.5" fill="#fff" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="978" cy="464.4" r="4.5" fill="#d9730d"/>
+<circle cx="982" cy="478.1" r="4.5" fill="#fff" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="1004" cy="447.6" r="4.5" fill="#d9730d"/>
+<circle cx="1008" cy="470.4" r="4.5" fill="#fff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="1118.0" y="266.0" font-size="8.5" fill="#d9730d" font-weight="700" text-anchor="end">both panels flash</text>
+</g>
+<text x="860.0" y="586.0" font-size="9" fill="#d9730d" font-weight="800" text-anchor="start" letter-spacing="0.8">USER ACTION</text>
+<text x="860.0" y="600.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Taps "Days in hospital" in the Ch 3 Explore bar.</text>
+<text x="860.0" y="622.0" font-size="9" fill="#0a64d6" font-weight="800" text-anchor="start" letter-spacing="0.8">SYSTEM RESPONSE</text>
+<text x="860.0" y="636.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Chart A switches from deaths to bed days; Chart B switches</text>
+<text x="860.0" y="650.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">to average stay. Both panels flash and the chip reads</text>
+<text x="860.0" y="664.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">"Showing: days in hospital · Pedestrians".</text>
+<text x="860.0" y="686.0" font-size="9" fill="#222" font-weight="800" text-anchor="start" letter-spacing="0.8">SAM LEARNS</text>
+<text x="860.0" y="700.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Pedestrians are 6.5% of admissions but 13.1% of bed days</text>
+<text x="860.0" y="714.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">(2016–21). One control, two views.</text>
+<circle cx="51.0" cy="786.0" r="11" fill="#d9730d" stroke="#fff" stroke-width="1.5"/>
+<text x="51.0" y="790.5" font-size="12" fill="#fff" font-weight="800" text-anchor="middle">4</text>
+<text x="70.0" y="790.0" font-size="13" fill="#222" font-weight="800" text-anchor="start">Taps a mark for a tooltip</text>
+<rect x="40.0" y="800.0" width="270.0" height="440.0" rx="16" fill="#faf9f6" stroke="#9a9892" stroke-width="1.5"/>
+<clipPath id="c4"><rect x="40" y="800" width="270" height="440" rx="16"/></clipPath>
+<g clip-path="url(#c4)">
+<rect x="40.0" y="800.0" width="270.0" height="26.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="50.0" y="817.0" font-size="9.5" fill="#222" font-weight="800" text-anchor="start">Beyond the Road Toll</text>
+<rect x="40.0" y="826.0" width="270.0" height="22.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="50.0" y="841.0" font-size="8.5" fill="#0a64d6" font-weight="600" text-anchor="start">01   02   03 Severity   04   05   → Verdict</text>
+<rect x="46.0" y="854.0" width="258.0" height="40.0" rx="0" fill="#efede8" stroke="#cfcdc7" stroke-width="1"/>
+<text x="100.0" y="868.0" font-size="8" fill="#6b7280" font-weight="500" text-anchor="start">Measure harm by: Deaths | Days</text>
+<text x="52.0" y="868.0" font-size="8" fill="#6b7280" font-weight="800" text-anchor="start" letter-spacing="1">EXPLORE</text>
+<rect x="46.0" y="900.0" width="258.0" height="320.0" rx="5" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<rect x="46.0" y="900.0" width="258.0" height="3.0" rx="0" fill="#d9730d"/>
+<rect x="52.0" y="910.0" width="14.0" height="14.0" rx="2" fill="#222"/>
+<text x="59.0" y="921.0" font-size="9" fill="#fff" font-weight="800" text-anchor="middle">A</text>
+<text x="72.0" y="921.0" font-size="8" fill="#222" font-weight="700" text-anchor="start">Pedestrians: 6.5% of admissions, 13.1% of bed days</text>
+<rect x="54.0" y="948.0" width="50.0" height="6.0" rx="3" fill="#cfcdc7"/>
+<rect x="112.0" y="940.0" width="121.0" height="12.0" rx="0" fill="#cfcdc7"/>
+<rect x="112.0" y="954.0" width="99.0" height="12.0" rx="0" fill="#9a9892"/>
+<rect x="54.0" y="988.0" width="50.0" height="6.0" rx="3" fill="#cfcdc7"/>
+<rect x="112.0" y="980.0" width="44.0" height="12.0" rx="0" fill="#cfcdc7"/>
+<rect x="112.0" y="994.0" width="44.0" height="12.0" rx="0" fill="#9a9892"/>
+<rect x="54.0" y="1028.0" width="50.0" height="6.0" rx="3" fill="#cfcdc7"/>
+<rect x="112.0" y="1020.0" width="55.0" height="12.0" rx="0" fill="#cfcdc7"/>
+<rect x="112.0" y="1034.0" width="49.5" height="12.0" rx="0" fill="#9a9892"/>
+<rect x="54.0" y="1068.0" width="50.0" height="6.0" rx="3" fill="#cfcdc7"/>
+<rect x="112.0" y="1060.0" width="33.0" height="12.0" rx="0" fill="#cfcdc7"/>
+<rect x="112.0" y="1074.0" width="33.0" height="12.0" rx="0" fill="#9a9892"/>
+<rect x="54.0" y="1108.0" width="50.0" height="6.0" rx="3" fill="#cfcdc7"/>
+<rect x="112.0" y="1100.0" width="28.6" height="12.0" rx="0" fill="#cfcdc7"/>
+<rect x="112.0" y="1114.0" width="52.8" height="12.0" rx="0" fill="#9a9892"/>
+<rect x="48.0" y="1095.0" width="248.0" height="35.0" rx="3" fill="#e6f0fb" stroke="#0a64d6" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+<rect x="80.0" y="1022.0" width="200.0" height="62.0" rx="4" fill="#fff" stroke="#222" stroke-width="1"/>
+<text x="90.0" y="1040.0" font-size="10" fill="#222" font-weight="700" text-anchor="start">Pedestrian</text>
+<text x="90.0" y="1055.0" font-size="9" fill="#6b7280" font-weight="400" text-anchor="start">6.5% of admissions</text>
+<text x="90.0" y="1070.0" font-size="9" fill="#6b7280" font-weight="400" text-anchor="start">13.1% of bed days (2016–21)</text>
+<path d="M150,1084 l-6,10 l14,-6" fill="none" stroke="#222" stroke-width="1"/>
+<circle cx="160" cy="1122" r="15" fill="#d9730d" opacity="0.28"/><circle cx="160" cy="1122" r="6" fill="#d9730d"/>
+</g>
+<text x="40.0" y="1266.0" font-size="9" fill="#d9730d" font-weight="800" text-anchor="start" letter-spacing="0.8">USER ACTION</text>
+<text x="40.0" y="1280.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Taps the Pedestrian bar in Chart A.</text>
+<text x="40.0" y="1302.0" font-size="9" fill="#0a64d6" font-weight="800" text-anchor="start" letter-spacing="0.8">SYSTEM RESPONSE</text>
+<text x="40.0" y="1316.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">A tooltip opens with the exact values. A second tap on the</text>
+<text x="40.0" y="1330.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">bar, or a tap elsewhere, closes it.</text>
+<text x="40.0" y="1352.0" font-size="9" fill="#222" font-weight="800" text-anchor="start" letter-spacing="0.8">SAM LEARNS</text>
+<text x="40.0" y="1366.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Exact figures are one tap away; the chart stays uncluttered</text>
+<text x="40.0" y="1380.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">by default.</text>
+<circle cx="461.0" cy="786.0" r="11" fill="#d9730d" stroke="#fff" stroke-width="1.5"/>
+<text x="461.0" y="790.5" font-size="12" fill="#fff" font-weight="800" text-anchor="middle">5</text>
+<text x="480.0" y="790.0" font-size="13" fill="#222" font-weight="800" text-anchor="start">Switches to a per-100,000 view</text>
+<rect x="450.0" y="800.0" width="270.0" height="440.0" rx="16" fill="#faf9f6" stroke="#9a9892" stroke-width="1.5"/>
+<clipPath id="c5"><rect x="450" y="800" width="270" height="440" rx="16"/></clipPath>
+<g clip-path="url(#c5)">
+<rect x="450.0" y="800.0" width="270.0" height="26.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="460.0" y="817.0" font-size="9.5" fill="#222" font-weight="800" text-anchor="start">Beyond the Road Toll</text>
+<rect x="450.0" y="826.0" width="270.0" height="22.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="460.0" y="841.0" font-size="8.5" fill="#0a64d6" font-weight="600" text-anchor="start">01   02   03   04   05 Equity   → Verdict</text>
+<rect x="456.0" y="854.0" width="258.0" height="92.0" rx="0" fill="#efede8" stroke="#cfcdc7" stroke-width="1"/>
+<text x="462.0" y="868.0" font-size="8" fill="#6b7280" font-weight="800" text-anchor="start" letter-spacing="1">EXPLORE</text>
+<text x="462.0" y="882.0" font-size="8.5" fill="#6b7280" font-weight="600" text-anchor="start">Chart A</text>
+<rect x="462.0" y="886.0" width="117.0" height="26.0" rx="4" fill="#0a64d6" stroke="#0a64d6" stroke-width="1.4"/>
+<text x="520.5" y="902.1" font-size="9" fill="#fff" font-weight="600" text-anchor="middle">Per 100,000</text>
+<rect x="579.0" y="886.0" width="117.0" height="26.0" rx="4" fill="#fff" stroke="#0a64d6" stroke-width="1.4"/>
+<text x="637.5" y="902.1" font-size="9" fill="#0a64d6" font-weight="600" text-anchor="middle">Index (2011 = 100)</text>
+<rect x="462.0" y="920.0" width="246.0" height="16.0" rx="8" fill="#fff" stroke="#b5b3ac" stroke-width="1"/>
+<text x="585.0" y="931.0" font-size="7.5" fill="#222" font-weight="500" text-anchor="middle">Showing: per 100,000 · First Nations vs non-Indigenous</text>
+<circle cx="510" cy="910" r="15" fill="#d9730d" opacity="0.28"/><circle cx="510" cy="910" r="6" fill="#d9730d"/>
+<rect x="456.0" y="954.0" width="258.0" height="200.0" rx="5" fill="#fff" stroke="#d9730d" stroke-width="1.6"/>
+<rect x="462.0" y="962.0" width="14.0" height="14.0" rx="2" fill="#222"/>
+<text x="469.0" y="973.0" font-size="9" fill="#fff" font-weight="800" text-anchor="middle">A</text>
+<text x="482.0" y="973.0" font-size="8.5" fill="#222" font-weight="700" text-anchor="start">Hospitalisations per 100,000 people</text>
+<line x1="486.0" y1="1004.0" x2="690.0" y2="1004.0" stroke="#e2e0da" stroke-width="1"/>
+<line x1="486.0" y1="1038.0" x2="690.0" y2="1038.0" stroke="#e2e0da" stroke-width="1"/>
+<line x1="486.0" y1="1072.0" x2="690.0" y2="1072.0" stroke="#e2e0da" stroke-width="1"/>
+<line x1="486.0" y1="1106.0" x2="690.0" y2="1106.0" stroke="#e2e0da" stroke-width="1"/>
+<path d="M486,1074 L586,1038 L660,1006" fill="none" stroke="#d9730d" stroke-width="2.6"/>
+<path d="M486,1072 L586,1072 L660,1072" fill="none" stroke="#6b7280" stroke-width="2.6" stroke-dasharray="6 4"/>
+<text x="664.0" y="1008.0" font-size="10" fill="#d9730d" font-weight="800" text-anchor="start">226</text>
+<text x="664.0" y="1076.0" font-size="10" fill="#6b7280" font-weight="800" text-anchor="start">149</text>
+<text x="486.0" y="1104.0" font-size="8.5" fill="#6b7280" font-weight="400" text-anchor="start">2011</text>
+<text x="586.0" y="1104.0" font-size="8.5" fill="#6b7280" font-weight="400" text-anchor="middle">2016</text>
+<text x="660.0" y="1104.0" font-size="8.5" fill="#6b7280" font-weight="400" text-anchor="end">2021</text>
+<text x="708.0" y="952.0" font-size="8.5" fill="#d9730d" font-weight="700" text-anchor="end">panel flashes</text>
+</g>
+<text x="450.0" y="1266.0" font-size="9" fill="#d9730d" font-weight="800" text-anchor="start" letter-spacing="0.8">USER ACTION</text>
+<text x="450.0" y="1280.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Scrolls to Ch 5, tries "Index (2011 = 100)", then taps "Per</text>
+<text x="450.0" y="1294.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">100,000".</text>
+<text x="450.0" y="1316.0" font-size="9" fill="#0a64d6" font-weight="800" text-anchor="start" letter-spacing="0.8">SYSTEM RESPONSE</text>
+<text x="450.0" y="1330.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Chart A redraws as hospitalisations per 100,000 people; the</text>
+<text x="450.0" y="1344.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">chip and title update and the change is announced.</text>
+<text x="450.0" y="1366.0" font-size="9" fill="#222" font-weight="800" text-anchor="start" letter-spacing="0.8">SAM LEARNS</text>
+<text x="450.0" y="1380.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Rates remove population size: First Nations 145 to 226 per</text>
+<text x="450.0" y="1394.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">100,000 (2011 to 2021); non-Indigenous 149 to 149.</text>
+<circle cx="871.0" cy="786.0" r="11" fill="#d9730d" stroke="#fff" stroke-width="1.5"/>
+<text x="871.0" y="790.5" font-size="12" fill="#fff" font-weight="800" text-anchor="middle">6</text>
+<text x="890.0" y="790.0" font-size="13" fill="#222" font-weight="800" text-anchor="start">Opens Behind the Data</text>
+<rect x="860.0" y="800.0" width="270.0" height="440.0" rx="16" fill="#faf9f6" stroke="#9a9892" stroke-width="1.5"/>
+<clipPath id="c6"><rect x="860" y="800" width="270" height="440" rx="16"/></clipPath>
+<g clip-path="url(#c6)">
+<rect x="860.0" y="800.0" width="270.0" height="26.0" rx="0" fill="#fff" stroke="#cfcdc7" stroke-width="1"/>
+<text x="870.0" y="817.0" font-size="9.5" fill="#222" font-weight="800" text-anchor="start">Beyond the Road Toll</text>
+<text x="872.0" y="856.0" font-size="8" fill="#6b7280" font-weight="700" text-anchor="start" letter-spacing="1">THE VERDICT</text>
+<text x="872.0" y="878.0" font-size="13" fill="#222" font-weight="800" text-anchor="start">Safer cars solved half the</text>
+<text x="872.0" y="896.0" font-size="13" fill="#222" font-weight="800" text-anchor="start">road toll. Unprotected</text>
+<text x="872.0" y="914.0" font-size="13" fill="#222" font-weight="800" text-anchor="start">Australians carry the rest.</text>
+<rect x="872.0" y="928.0" width="246.0" height="5.0" rx="3" fill="#cfcdc7"/>
+<rect x="872.0" y="940.0" width="246.0" height="5.0" rx="3" fill="#cfcdc7"/>
+<rect x="872.0" y="952.0" width="172.2" height="5.0" rx="3" fill="#cfcdc7"/>
+<rect x="872.0" y="1000.0" width="246.0" height="52.0" rx="4" fill="#fff" stroke="#0a64d6" stroke-width="1.2"/>
+<text x="882.0" y="1022.0" font-size="10.5" fill="#0a64d6" font-weight="700" text-anchor="start">Solutions &amp; Personal Actions</text>
+<rect x="882.0" y="1032.0" width="200.0" height="4.0" rx="2" fill="#cfcdc7"/>
+<rect x="872.0" y="1062.0" width="246.0" height="52.0" rx="4" fill="#e6f0fb" stroke="#0a64d6" stroke-width="1.6"/>
+<text x="882.0" y="1084.0" font-size="10.5" fill="#0a64d6" font-weight="700" text-anchor="start">Behind the Data (4 Checks)</text>
+<rect x="882.0" y="1094.0" width="200.0" height="4.0" rx="2" fill="#cfcdc7"/>
+<circle cx="1070" cy="1082" r="15" fill="#d9730d" opacity="0.28"/><circle cx="1070" cy="1082" r="6" fill="#d9730d"/>
+<rect x="872.0" y="1140.0" width="246.0" height="80.0" rx="4" fill="#efede8" stroke="#9a9892" stroke-width="1" stroke-dasharray="5 3"/>
+<text x="995.0" y="1160.0" font-size="11" fill="#222" font-weight="800" text-anchor="middle">causes.html</text>
+<text x="995.0" y="1176.0" font-size="9" fill="#6b7280" font-weight="500" text-anchor="middle">Behind the Data · four checks</text>
+<text x="995.0" y="1192.0" font-size="9" fill="#0a64d6" font-weight="600" text-anchor="middle">Check 1 · 2 · 3 · 4</text>
+<path d="M995.0,1112 L995.0,1136" fill="none" stroke="#d9730d" stroke-width="2" marker-end="url(#ar)"/>
+</g>
+<text x="860.0" y="1266.0" font-size="9" fill="#d9730d" font-weight="800" text-anchor="start" letter-spacing="0.8">USER ACTION</text>
+<text x="860.0" y="1280.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">At the verdict, taps the "Behind the Data (4 Checks)" card.</text>
+<text x="860.0" y="1302.0" font-size="9" fill="#0a64d6" font-weight="800" text-anchor="start" letter-spacing="0.8">SYSTEM RESPONSE</text>
+<text x="860.0" y="1316.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Opens causes.html at the top: four checks on population</text>
+<text x="860.0" y="1330.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">growth, state counting rules, April 2020 and First Nations</text>
+<text x="860.0" y="1344.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">recording.</text>
+<text x="860.0" y="1366.0" font-size="9" fill="#222" font-weight="800" text-anchor="start" letter-spacing="0.8">SAM LEARNS</text>
+<text x="860.0" y="1380.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">The claims were tested, not just asserted. She can also read</text>
+<text x="860.0" y="1394.0" font-size="11" fill="#222" font-weight="400" text-anchor="start">Solutions from the same card pair.</text>
+<path d="M318,330 L444,330" fill="none" stroke="#9a9892" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M728,330 L854,330" fill="none" stroke="#9a9892" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M318,1010 L444,1010" fill="none" stroke="#9a9892" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M728,1010 L854,1010" fill="none" stroke="#9a9892" stroke-width="2" marker-end="url(#ar)"/>
+<text x="630.0" y="1486.0" font-size="10.5" fill="#6b7280" font-weight="400" text-anchor="middle" font-style="italic">Frames 3 and 5 use the board's own controls; frame 4 uses a mark tooltip; all three work by touch, mouse or keyboard.</text></svg>
